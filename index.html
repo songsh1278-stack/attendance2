@@ -3,6 +3,20 @@
 <head>
 <base target="_top">
 <meta charset="utf-8">
+<script>(function(){var OK='https://songsh1278-stack.github.io/attendance2/',h=location.hostname;if(location.href.indexOf(OK)!==0&&h!=='localhost'&&h!=='127.0.0.1'&&h!=='')location.replace(OK)})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="교회학교 교육부 주일 출석·달란트·명단 관리">
+<meta name="theme-color" content="#6E1F2E">
+<meta name="apple-mobile-web-app-title" content="출석부">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:title" content="신당중앙교회">
+<meta property="og:description" content="교회학교 교육부 주일 출석·달란트·명단 관리">
+<meta property="og:image" content="icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://script.google.com">
+<link rel="preconnect" href="https://script.googleusercontent.com">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1967,10 +1981,10 @@ function openEvent(id,date){
 function openGuide(){
   const ov=document.createElement("div");ov.className="overlay";
   ov.innerHTML=`<div class="sheet guide" role="dialog" aria-label="${guideName()}"><h3>${guideName()}</h3>
-    <p class="muted" style="margin:0;font-size:14px">처음에는 임원에게 받은 <b>QR</b>로 들어오고, 바로 <b>내 비밀번호</b>를 만들어요. 그 뒤로는 앱을 열기만 하면 들어와요. 들어가면 <b>우리 반</b>만 보여요.</p>
-    <h4>1. 앱 설치 (처음 한 번)</h4><ol><li>주소 <b class="guide-url">임원이 알려 준 앱 주소</b> 를 열어요. 임원이 보낸 링크를 눌러도 돼요.</li><li><b>안드로이드</b>: 크롬 오른쪽 위 <b>︙</b> → <b>홈 화면에 추가</b> (또는 앱 설치)</li><li><b>아이폰</b>: 사파리 아래 <b>공유 버튼</b> → <b>홈 화면에 추가</b></li><li>카카오톡에서 QR 링크를 누르면 <b>크롬(사파리)이 저절로 열려요</b>. 안 열리면 <b>⋮ → 다른 브라우저로 열기</b>를 눌러요.</li><li><b>아이폰 홈 화면 앱</b>은 사파리와 로그인이 따로예요. 홈 화면 앱에서는 [로그인]에서 이름과 내 비밀번호로 들어오거나, [QR 링크로 로그인]에 받은 링크를 붙여 넣어요.</li></ol>
-    <h4>2. 들어가기</h4><ol><li><b>처음</b>에는 임원에게 받은 <b>QR</b>을 휴대폰 <b>기본 카메라</b>로 찍어요(카카오톡으로 받은 링크를 눌러도 돼요). 바로 로그인되고 <b>내 비밀번호</b>를 만들라는 창이 떠요. 영문과 숫자를 섞어 6자리 이상으로 만들어 두세요.</li><li>그 뒤로는 앱을 <b>열기만 하면 바로</b> 들어와요. 선생님은 휴대폰·PC 상관없이 <b>기기 1대</b>만 쓸 수 있어요. 새 기기에서 로그인하면 전에 쓰던 기기는 저절로 로그아웃돼요.</li><li>휴대폰을 바꿨거나 브라우저 기록을 지웠다면 메인 화면의 <b>[로그인]</b>을 눌러 <b>이름</b>과 <b>내 비밀번호</b>를 넣어요. 비밀번호를 잊었으면 임원에게 초기화와 새 QR을 부탁하세요.</li><li><b>처음 로그인할 때는 10초쯤 걸릴 수 있어요.</b> 화면 위에 "확인 중… 잠시만 기다려 주세요"가 떠 있는 동안은 버튼을 다시 누르지 말고 기다려요.</li><li>제목 옆에 "담임 · 2학년"처럼 보이면 성공! 활동 기록에도 내 이름이 남아요.</li><li>교사 명단의 <b>내 이름은 직접 고칠 수 없어요</b>(로그인과 담임 반이 이름으로 정해져요). 이름이 틀렸으면 임원에게 고쳐 달라고 말씀해 주세요.</li></ol>
-    <h4>2-1. 내 비밀번호</h4><ol><li>QR로 처음 들어오면 <b>"내 비밀번호를 만들어 주세요"</b> 창이 떠요. 새 비밀번호(영문+숫자 6자리 이상, 대소문자 구분 없음)를 두 번 적고 <b>[만들기]</b>를 눌러요.</li><li>[나중에]를 눌렀다면 앱을 열 때마다 다시 물어요. 메인 화면 <b>내 비밀번호</b> 칸의 <b>[내 비밀번호 만들기]</b>에서도 만들 수 있어요.</li><li>바꿀 때는 같은 곳의 <b>[내 비밀번호 변경]</b>. QR로 등록된 기기에서는 지금 비밀번호를 몰라도 새로 정할 수 있어요.</li><li>잊어버렸고 등록된 기기도 없으면 임원에게 <b>비밀번호 초기화</b>와 <b>새 QR</b>을 부탁하세요.</li></ol><h4>2-2. 보조교사 (반 담임이 아닌 선생님)</h4><ol><li>교사 명단에 이름이 있으면 반 담임이 아니어도 들어올 수 있어요. 들어오는 방법은 담임과 똑같아요: <b>QR</b>로 처음 들어오고 <b>내 비밀번호</b>를 만들어요.</li><li>보조교사는 <b>일정 탭만</b> 보여요. 일정과 자료실 파일은 볼 수만 있어요.</li><li>나중에 반 담임으로 배치되면 따로 할 일 없이 그 반이 저절로 열려요.</li><li>내 이름은 직접 고칠 수 없어요. 이름이 틀렸으면 임원에게 부탁하세요.</li></ol>
+    <p class="muted" style="margin:0;font-size:14px">임원에게 받은 <b>본인 전용 QR 링크</b>로 들어와요. 비밀번호는 없어요. 이 링크는 <b>1회용이 아니고 기간 제한도 없어서</b> 언제든 다시 눌러 로그인할 수 있어요. 들어가면 <b>우리 반</b>만 보여요.</p>
+    <h4>1. 앱 설치 (처음 한 번)</h4><ol><li>주소 <b class="guide-url">임원이 알려 준 앱 주소</b> 를 열어요. 임원이 보낸 링크를 눌러도 돼요.</li><li><b>안드로이드</b>: 크롬 오른쪽 위 <b>︙</b> → <b>홈 화면에 추가</b> (또는 앱 설치)</li><li><b>아이폰</b>: 사파리 아래 <b>공유 버튼</b> → <b>홈 화면에 추가</b></li><li>카카오톡에서 QR 링크를 누르면 <b>크롬(사파리)이 저절로 열려요</b>. 안 열리면 <b>⋮ → 다른 브라우저로 열기</b>를 눌러요.</li><li><b>아이폰 홈 화면 앱</b>은 사파리와 로그인이 따로예요. 홈 화면 앱에서는 [로그인]에 받은 링크를 붙여 넣어요.</li></ol>
+    <h4>2. 들어가기</h4><ol><li><b>처음</b>에는 임원에게 받은 <b>QR</b>을 휴대폰 <b>기본 카메라</b>로 찍어요(카카오톡으로 받은 링크를 눌러도 돼요). 본인 이름이 맞는지 확인하고 <b>[본인이 맞아요, 로그인]</b>을 누르면 바로 로그인돼요. 받은 링크는 지우지 말고 잘 보관해 두세요.</li><li>그 뒤로는 앱을 <b>열기만 하면 바로</b> 들어와요. 선생님은 휴대폰·PC 상관없이 <b>기기 1대</b>만 쓸 수 있어요. 새 기기에서 로그인하면 전에 쓰던 기기는 저절로 로그아웃돼요.</li><li>휴대폰을 바꿨거나 브라우저 기록을 지웠다면 <b>받아 둔 링크를 다시 눌러</b> 들어와요(시간이 지나도 괜찮아요). 링크를 잃어버렸으면 임원에게 다시 보내 달라고 하세요. 같은 링크예요.</li><li><b>처음 로그인할 때는 10초쯤 걸릴 수 있어요.</b> 화면 위에 "확인 중… 잠시만 기다려 주세요"가 떠 있는 동안은 버튼을 다시 누르지 말고 기다려요.</li><li>제목 옆에 "담임 · 2학년"처럼 보이면 성공! 활동 기록에도 내 이름이 남아요.</li><li>교사 명단의 <b>내 이름은 직접 고칠 수 없어요</b>(로그인과 담임 반이 이름으로 정해져요). 이름이 틀렸으면 임원에게 고쳐 달라고 말씀해 주세요.</li></ol>
+    <h4>2-1. 로그인 링크</h4><ol><li>비밀번호는 쓰지 않아요. <b>본인 전용 QR 링크</b>만 있으면 돼요.</li><li>링크는 <b>1회용이 아니고 기간 제한도 없어요.</b> 로그인이 풀리거나 새 휴대폰을 쓸 때 같은 링크를 다시 누르면 돼요.</li><li>링크는 <b>본인만</b> 써요. 다른 사람에게 보내지 마세요. 새어 나갔으면 임원에게 <b>새 링크로 바꿔 달라</b>고 하세요(전 링크는 쓸 수 없게 돼요).</li></ol><h4>2-2. 보조교사 (반 담임이 아닌 선생님)</h4><ol><li>교사 명단에 이름이 있으면 반 담임이 아니어도 들어올 수 있어요. 들어오는 방법은 담임과 똑같아요: 받은 <b>QR 링크</b>로 들어와요.</li><li>보조교사는 <b>일정 탭만</b> 보여요. 일정과 자료실 파일은 볼 수만 있어요.</li><li>나중에 반 담임으로 배치되면 따로 할 일 없이 그 반이 저절로 열려요.</li><li>내 이름은 직접 고칠 수 없어요. 이름이 틀렸으면 임원에게 부탁하세요.</li></ol>
     <h4>3. 출결메모 (주일 출석)</h4><ol><li>위쪽 날짜가 오늘 주일인지 확인해요. ‹ › 로 다른 주일로 가요.</li><li><b>체크 칸</b>: 누르면 출석, 다시 누르면 취소</li><li><b>메모</b>: 결석 이유 적기 ("감기·아픔" 같은 버튼도 있어요)</li><li><b>전화</b>: 누르면 그 학생의 <b>대표전화</b>로 바로 걸려요. 대표전화는 학생마다 명단 [수정]에서 <b>[대표]</b>에 체크한 번호예요. 체크하지 않았으면 영아·유아부는 부모님, 유소년·중고등부는 학생 번호예요 (없으면 다른 번호). 컴퓨터에서는 번호 창이 떠요.</li><li>숫자 칸(달란트 등): ▲▼ 를 누르거나 숫자를 눌러 적어요. 달란트는 여기서만 줘요.</li><li><b>담임 선생님 출석</b>: 우리 반 담임 줄 바로 아래에 선생님 이름이 <b>연보라색 줄</b>로 나와요. 거기서 선생님 출석·메모도 체크해요. (교사 명단의 이름과 담임 이름이 같아야 나와요)</li><li><b>저장</b>: 따로 저장 버튼을 누르지 않아도 체크하면 자동으로 저장돼요. 화면 아래 <b>저장 막대</b>에서 "저장 대기 → 저장 중… → ✓ 모두 저장됨"을 확인하세요. 다 저장되면 막대는 잠깐 뒤 저절로 사라져요. 바로 보내려면 <b>[지금 저장]</b>, 인터넷이 끊겨 못 했으면 <b>[다시 저장]</b>을 눌러요.</li></ol>
     <h4>4. 명단 (연락처 포함)</h4><ol><li><b>[+ 사람 추가]</b>로 새 학생을 넣어요. 연락처·주소도 같이 적을 수 있어요.</li><li>이름을 누르면 보호자·부모 연락처와 주소가 보여요. <b>[전화]</b>, <b>[복사]</b>도 여기서.</li><li><b>[수정]</b>: 사진·반·생일·메모·연락처·주소를 한 창에서 위에서 아래로 차례대로 고쳐요. 컴퓨터에서는 사진 파일을 창 위로 <b>끌어다 놓아도</b> 돼요.</li><li><b>[삭제]</b>: 이름을 누른 창에서 눌러요. 한 번 더 눌러야 지워지고, 되돌릴 수 없어요.</li><li>사람 정보는 <b>명단 탭에서만</b> 고칠 수 있어요. 다른 탭에서는 보기만 해요.</li><li><b>대표전화</b>: [수정]에서 부모 연락처·학생 연락처 옆 <b>[대표]</b> 중 하나에 체크하고 저장해요. 출결메모의 <b>[전화]</b>를 누르면 그 번호로 바로 걸려요. 이름을 누른 창에서 전화기 아이콘을 눌러 바꿀 수도 있어요.</li><li>명단에서 <b>연보라색</b> 줄은 선생님이에요.</li><li>담임은 <b>우리 반</b> 학생의 연락처·주소만 볼 수 있어요.</li></ol>
     <h4>4-1. 통계 (출석 한눈에 보기)</h4><ol><li><b>기간별 학생 출석</b>: <b>[이번 주] [최근 한 달] [연도별]</b> 중 하나를 골라요. 이번 주는 펼치면 반별 출석·결석 명단이 바로 보이고, 최근 한 달·연도별은 기간 → 주일 → 반별 명단 순서로 펼쳐져요. 처음에는 최근 기간과 이번 주일만 펼쳐져 있어요.</li><li><b>개인별 누적</b>: 이름 옆에 <b>출석 34/42 (달란트 120개)</b>처럼 올해 출석/전체 주일 수와 달란트가 나와요. 이름을 펼치면 주일마다 출석(●)·결석(○)이 보여요(위에서 이번 주를 골라도 여기는 최근 한 달).</li><li><b>지난 출석 고치기</b>: 개인별 누적의 <b>●/○를 누르면</b> 그 주일 출석이 바뀌어요. 잘못 눌렀으면 한 번 더 누르면 돼요.</li><li><b>[ㄱㄴ순] [출석순] [학년별]</b>로 순서를 바꾸고, <b>[창 접기]</b>는 사람 칸만, <b>[모두 접기]</b>는 개인별 누적 전체를 접어요.</li><li><b>[엑셀로 받기]</b>: 개인·학년·전체와 <b>개인 일자별</b>(주일마다 O/-) 시트가 한 파일에 담겨요.</li><li>펼치고 접은 상태와 고른 탭·순서는 이 기기에 기억돼요.</li></ol>
@@ -1978,9 +1992,9 @@ function openGuide(){
     <h4>6. 출석 · 제적 · 졸업</h4><ol><li>명단 위쪽 <b>[출석] [제적] [졸업]</b> 을 눌러 나눠 봐요.</li><li>더 이상 안 나오는 학생: 이름 → [수정] → 상태를 <b>제적</b>으로. 졸업한 학생은 <b>졸업</b>으로.</li><li>제적·졸업 학생은 출석 명단에서 빠지지만 기록은 그대로 남아요.</li><li>다시 나오면 [제적] 목록에서 <b>[출석으로]</b>를 눌러요.</li></ol>
     <h4>7. 엑셀로 한 번에 (명단 · 연락처)</h4><ol><li>명단 탭 <b>엑셀</b> 줄의 <b>[양식 받기]</b>로 파일을 받아요. 지금 명단이 채워져 있어요.</li><li>'명단' 시트에 이름·반·생일·연락처·주소를 적어요. 생일은 15/03/15 처럼(연도 생략 가능). 빈 칸은 원래 값을 그대로 둬요.</li><li><b>[올리기]</b>로 파일을 고르고 확인. 이름·생일·연락처가 같은 사람은 같은 사람으로 보고 기존 정보 위에 덮어써요(없으면 이름과 반이 같은 사람). 없는 사람은 새로 들어가요.</li><li>담임은 <b>우리 반</b> 학생만 올라가요. 파일에서 줄을 지워도 앱에서는 지워지지 않아요.</li><li>출석부 전체를 저장해 두려면 <b>통계</b> 탭의 <b>[엑셀로 내보내기]</b>를 눌러요.</li></ol>
     <h4>8. 일정 · 자료실</h4><ol><li><b>일정</b> 탭 <b>[달력]</b>: 날짜를 누르면 그날 일정과 내용이 보여요. 일정 등록과 수정은 임원이 해요(날짜를 두 번 누르면 바로 등록·수정 창이 열려요).</li><li><b>[자료실]</b>: 공과 교재·양식·연락망처럼 부서에서 함께 쓰는 파일이에요. 일정과는 따로예요.</li><li><b>[+ 파일 올리기]</b>: 담임도 올릴 수 있어요 (10MB까지). 컴퓨터에서는 파일을 자료실 위로 <b>끌어다 놓아도</b> 되고, 여러 개를 한 번에 놓을 수 있어요. 담임이 올린 파일은 부서의 담임 모두가 볼 수 있어요.</li><li><b>[삭제]</b>: 담임도 지울 수 있어요. 한 번 더 눌러야 지워지고, 되돌릴 수 없어요.</li><li><b>[미리보기]</b>: 받지 않고 바로 봐요 (PDF·엑셀·워드·사진·텍스트). 한글·파워포인트는 <b>[내려받기]</b>로 열어요.</li><li><b>[보내기]</b>: 자료실 파일을 메일로 전해요. 받는 주소는 쉼표로 5명까지 적을 수 있고, 전할 말도 함께 보낼 수 있어요.</li><li><b>[관리자만 보기]</b> 표시가 붙은 파일은 임원과 총관리자만 볼 수 있어서 담임 화면에는 나오지 않아요.</li><li><b>[온라인 작성]</b>과 <b>[열기/수정]</b>(임원): 엑셀·워드·파워포인트·텍스트·CSV 파일을 내려받지 않고 구글 시트·문서·슬라이드로 열어 고쳐요. 고친 내용은 미리보기·내려받기·메일에 바로 반영돼요. 이 버튼과 공개 범위 바꾸기는 임원만 쓸 수 있어요.</li><li>작성본 링크는 밖으로 알리지 마세요.</li></ol>
-    <h4>9. 반 이름 · 반 편성 (임원)</h4><ol><li>화면 위쪽 반(학년) 칩을 <b>더블클릭</b>(휴대폰은 <b>두 번 톡톡</b>)하면 그 반 이름을 바꿀 수 있어요. 예: 1학년 → 1학년 사랑반</li><li>명단 탭 <b>[반 관리]</b>·<b>[이름 바꾸기]</b>와 같은 이름이라, 한쪽에서 바꾸면 다른 쪽에도 그대로 보여요.</li><li>이름만 바뀌고 출석·담임은 그대로 이어져요. 반 이름은 임원만 바꿀 수 있어요.</li><li><b>로그인 관리</b>: 메인 화면 <b>[로그인 관리] → [선생님 관리]</b>에서 선생님마다 <b>[QR]</b>을 만들어 줘요. 비밀번호가 있는지, 기기가 몇 대인지 보이고, 잊은 비밀번호는 <b>[비밀번호 초기화]</b> 뒤 새 QR을 주면 돼요. 새 QR을 만들면 전에 만든 QR은 쓸 수 없어요.</li><li>두 반을 맡은 선생님은 반 설정에서 두 반의 담임으로 넣으면 같은 로그인으로 두 반이 함께 열려요.</li><li><b>임원 본인</b>도 QR로 처음 들어와 <b>내 비밀번호</b>(영문+숫자 6자리 이상, 대소문자 구분 없음)를 만들어요. 다른 기기에서는 [로그인]에 <b>이메일</b>과 그 비밀번호를 넣어요. 연말 학년 등반 때도 이 비밀번호로 확인해요.</li><li>명단에서 선생님 이름을 고치면 반 담임 칸의 이름도 같이 바뀌어요.</li><li><b>통계 아래 표</b>: 임원은 우리 부서 <b>학년별 통계</b>, 공동관리자·총관리자는 <b>부서별 통계</b>(부서마다 [학년별 열기])를 볼 수 있어요. 이번 주·한 달·올해 출석률을 비교해요.</li><li><b>영아교육팀</b>은 나이와 관계없이 반을 만들어요. 명단 탭 <b>[반 관리]</b>에서 반 추가·삭제·순서, <b>[반 배정]</b>에서 아이마다 반을 골라요. 나이는 사람 [수정] 창에서 따로 적어요.</li></ol>
-    <h4>10. 로그인이 안 될 때</h4><ol><li>비밀번호를 잊었으면 임원에게 <b>비밀번호 초기화</b>와 <b>새 QR</b>을 부탁하는 게 가장 빨라요.</li><li>QR이 "이미 사용했거나 무효가 된 QR"이라고 나오면 임원에게 <b>가장 최근 QR</b>을 다시 받아요.</li><li>그 밖에는 [로그인] 창 아래 <b>[로그인이 안 되나요? 관리자에게 요청하기]</b>를 눌러요.</li><li>부서·직책·이름·요청사항을 적어요. 답을 받을 <b>이메일이나 연락처</b>도 적어 주세요.</li><li><b>[메일로 보내기]</b>: 총관리자에게 메일과 휴대폰 알림으로 바로 전달되고, 적어 준 이메일이나 문자로 답이 와요.</li></ol>
-    <h4>11. 지켜 주세요</h4><ol><li><b>내 비밀번호</b>와 받은 <b>QR(링크)</b>, 연락처, 자료실 파일은 다른 사람에게 알려 주지 마세요. QR은 단톡방에 올리지 말고 본인만 써요.</li><li>선생님은 휴대폰·PC 상관없이 <b>기기 1대</b>만 쓸 수 있어요. 새 기기에서 로그인하면 전에 쓰던 기기는 저절로 로그아웃돼요.</li><li>같이 쓰는 기기면 로그인할 때 <b>"이 기기에서 로그인 유지"</b>를 끄거나, 끝난 뒤 메인의 <b>로그아웃</b>을 눌러요.</li><li>휴대폰을 가로로 돌리면 위쪽 날짜·반 선택이 내용과 같이 올라가서 명단을 넓게 볼 수 있어요.</li><li>잘 안 되면 새로 고치거나 크롬·사파리에서 열어 보세요.</li></ol>
+    <h4>9. 반 이름 · 반 편성 (임원)</h4><ol><li>화면 위쪽 반(학년) 칩을 <b>더블클릭</b>(휴대폰은 <b>두 번 톡톡</b>)하면 그 반 이름을 바꿀 수 있어요. 예: 1학년 → 1학년 사랑반</li><li>명단 탭 <b>[반 관리]</b>·<b>[이름 바꾸기]</b>와 같은 이름이라, 한쪽에서 바꾸면 다른 쪽에도 그대로 보여요.</li><li>이름만 바뀌고 출석·담임은 그대로 이어져요. 반 이름은 임원만 바꿀 수 있어요.</li><li><b>로그인 관리</b>: 메인 화면 <b>[로그인 관리] → [선생님 관리]</b>에서 선생님마다 <b>[QR 보기]</b>로 전용 QR을 줘요. 기기가 몇 대인지 보여요. 같은 사람의 QR은 항상 같은 링크이고 기간 제한이 없어요. 링크가 새어 나갔을 때만 QR 창의 <b>[새 링크로 바꾸기]</b>를 눌러요(전 링크는 쓸 수 없게 돼요).</li><li>두 반을 맡은 선생님은 반 설정에서 두 반의 담임으로 넣으면 같은 로그인으로 두 반이 함께 열려요.</li><li><b>임원 본인</b>도 받은 QR 링크로 들어와요. 비밀번호는 없고, 연말 학년 등반 때도 따로 묻지 않아요.</li><li>명단에서 선생님 이름을 고치면 반 담임 칸의 이름도 같이 바뀌어요.</li><li><b>통계 아래 표</b>: 임원은 우리 부서 <b>학년별 통계</b>, 공동관리자·총관리자는 <b>부서별 통계</b>(부서마다 [학년별 열기])를 볼 수 있어요. 이번 주·한 달·올해 출석률을 비교해요.</li><li><b>영아교육팀</b>은 나이와 관계없이 반을 만들어요. 명단 탭 <b>[반 관리]</b>에서 반 추가·삭제·순서, <b>[반 배정]</b>에서 아이마다 반을 골라요. 나이는 사람 [수정] 창에서 따로 적어요.</li></ol>
+    <h4>10. 로그인이 안 될 때</h4><ol><li>링크를 잃어버렸으면 임원에게 <b>[QR 보기]</b>로 다시 보내 달라고 하세요. 같은 링크예요.</li><li>QR이 "사용할 수 없는 QR"이라고 나오면 링크가 새로 바뀐 거예요. 임원에게 <b>가장 최근 링크</b>를 다시 받아요.</li><li>그 밖에는 [로그인] 창 아래 <b>[로그인이 안 되나요? 관리자에게 요청하기]</b>를 눌러요.</li><li>부서·직책·이름·요청사항을 적어요. 답을 받을 <b>이메일이나 연락처</b>도 적어 주세요.</li><li><b>[메일로 보내기]</b>: 총관리자에게 메일과 휴대폰 알림으로 바로 전달되고, 적어 준 이메일이나 문자로 답이 와요.</li></ol>
+    <h4>11. 지켜 주세요</h4><ol><li>받은 <b>QR(링크)</b>, 연락처, 자료실 파일은 다른 사람에게 알려 주지 마세요. QR은 단톡방에 올리지 말고 본인만 써요.</li><li>선생님은 휴대폰·PC 상관없이 <b>기기 1대</b>만 쓸 수 있어요. 새 기기에서 로그인하면 전에 쓰던 기기는 저절로 로그아웃돼요.</li><li>같이 쓰는 기기면 로그인할 때 <b>"이 기기에서 로그인 유지"</b>를 끄거나, 끝난 뒤 메인의 <b>로그아웃</b>을 눌러요.</li><li>휴대폰을 가로로 돌리면 위쪽 날짜·반 선택이 내용과 같이 올라가서 명단을 넓게 볼 수 있어요.</li><li>잘 안 되면 새로 고치거나 크롬·사파리에서 열어 보세요.</li></ol>
     <div class="actions"><div class="spacer"></div><button class="btn primary" data-close>닫기</button></div></div>`;
   document.body.appendChild(ov);
   getAppUrl().then(u=>{const b=ov.querySelector(".guide-url");if(b&&u)b.textContent=u.split(":"+"/"+"/").pop().replace(/[/]$/,"")});
@@ -2733,7 +2747,7 @@ async function redeemQr(code){
     ov.innerHTML=`<div class="sheet" role="dialog" aria-label="본인 전용 로그인 링크" style="border-radius:20px;max-width:440px;margin:0 16px"><h3>본인 전용 로그인 링크</h3>
       <p style="margin:6px 0 0;font-size:16px;line-height:1.6"><b>${esc(p.label)}</b> 전용 QR이에요.</p>
       <div class="notice" style="margin:10px 0 0;font-size:14px;line-height:1.6">이 링크는 <b>본인만</b> 쓸 수 있어요. <b>다른 사람에게 보내거나 단톡방에 올리지 마세요.</b> 누가 이 링크로 들어오면 그 사람이 <b>본인 이름으로</b> 출석부에 들어오게 돼요.</div>
-      <p class="muted" style="margin:10px 0 0;font-size:13px;line-height:1.6">본인이 아니면 [본인이 아니에요]를 누르고 링크를 보낸 관리자에게 알려 주세요. (${esc(p.exp)}까지 한 번만 쓸 수 있어요)</p>
+      <p class="muted" style="margin:10px 0 0;font-size:13px;line-height:1.6">본인이 아니면 [본인이 아니에요]를 누르고 링크를 보낸 관리자에게 알려 주세요. (${p.exp?esc(p.exp)+"까지 한 번만 쓸 수 있어요":"이 링크는 기간 제한 없이 언제든 다시 열어 로그인할 수 있어요"})</p>
       <div class="actions"><button class="btn" data-qn>본인이 아니에요</button><div class="spacer"></div><button class="btn primary" data-qy>본인이 맞아요, 로그인</button></div></div>`;
     document.body.appendChild(ov);
     ov.addEventListener("click",e=>{if(e.target.closest("[data-qy]")){ov.remove();res(true)}else if(e.target.closest("[data-qn]")){ov.remove();res(false)}})});
@@ -2741,8 +2755,8 @@ async function redeemQr(code){
   return doRedeemQr(code);
 }
 async function doRedeemQr(code){
-  try{const r=await call("qrUse",code);addDevTok(r.tok);stripQrHash();try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(_){}
-    alertBox("로그인했어요",r.label+"(으)로 이 기기에 등록했어요. 다음부터는 이 브라우저에서 열기만 하면 바로 들어와요. 받은 링크는 이제 쓸 수 없으니 지워 주시고, 다른 사람에게 전달하지 마세요. 이 휴대폰을 오래 안 쓰면 로그인이 풀릴 수 있으니, 내 비밀번호를 꼭 만들고 기억해 두세요."+(r.gone?" 선생님은 기기 1대, 관리자는 휴대폰 1대 + PC 1대까지라서 전에 등록한 "+r.gone+"은(는) 해제했어요.":""));return true}
+  try{const r=await call("qrUse",code);if(r.tok)addDevTok(r.tok);stripQrHash();try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(_){}
+    alertBox("로그인했어요",(r.again?r.label+"(으)로 로그인했어요. 이 기기는 이미 등록되어 있어요.":r.label+"(으)로 이 기기에 등록했어요. 다음부터는 이 브라우저에서 열기만 하면 바로 들어와요.")+" 이 링크는 시간이 지나도 언제든 다시 열어 로그인할 수 있으니 잘 보관하되, 다른 사람에게 전달하지 마세요. 로그인이 풀리면 이 링크를 다시 열면 돼요."+(r.gone?" 선생님은 기기 1대, 관리자는 휴대폰 1대 + PC 1대까지라서 전에 등록한 "+r.gone+"은(는) 해제했어요.":""));return true}
   catch(e){if(!e.net)stripQrHash();alertBox("QR로 로그인하지 못했어요",e.message);return false}
 }
 async function qrBoot(){
@@ -2757,39 +2771,16 @@ async function qrBoot(){
     return}
   await redeemQr(m[1]);
 }
-/* 하나로 합친 로그인 창: 선생님은 이름, 임원은 이메일 + 내 비밀번호. 총관리자는 숨은 관리자 로그인 */
-function openLogin(){
-  const ov=document.createElement("div");ov.className="overlay";
-  let last="";try{last=localStorage.getItem("ya-myname")||localStorage.getItem("ya-email")||reLogin().email||""}catch(_){}
-  ov.innerHTML=`<form class="sheet" role="dialog" aria-label="로그인"><h3>로그인</h3>
-    <p class="muted" style="margin:0;font-size:14px">선생님은 <b>이름</b>, 임원은 <b>이메일</b>을 넣고 <b>내 비밀번호</b>를 넣으세요. 처음이거나 비밀번호가 없으면 임원에게 <b>QR</b>을 받아 카메라로 찍으세요.</p>
-    <div class="form"><label class="full">이름 또는 이메일<input id="f-lid" type="text" autocomplete="username" autocapitalize="off" maxlength="100" placeholder="예: 홍길동" value="${esc(last)}" required></label>
-    <label class="full">내 비밀번호<input id="f-lpw" type="password" autocomplete="current-password" autocapitalize="off" maxlength="30" required></label>
-    <label class="inline full"><input type="checkbox" id="f-lrem" checked>이 기기에서 로그인 유지 <span class="muted" style="font-size:12px">(여러 사람이 쓰는 기기면 끄세요)</span></label></div>
-    <p class="err" id="lErr" hidden></p>
-    <p style="margin:2px 0 0;font-size:13px;text-align:center"><button type="button" class="btn" id="lQr" style="font-size:13px;padding:4px 10px">QR 링크로 로그인</button> <button type="button" class="btn" data-ask="pw" style="font-size:13px;padding:4px 10px">로그인이 안 되나요? 관리자에게 요청하기</button></p>
-    <div class="actions"><div class="spacer"></div><button type="button" class="btn" data-close>취소</button><button class="btn primary" type="submit">로그인</button></div></form>`;
-  document.body.appendChild(ov);const idI=ov.querySelector("#f-lid"),pwI=ov.querySelector("#f-lpw");(idI.value?pwI:idI).focus();
-  const err=m=>{const el=ov.querySelector("#lErr");el.textContent=m;el.hidden=false};
-  ov.addEventListener("click",e=>{if(e.target===ov||e.target.closest("[data-close]"))return ov.remove();if(e.target.closest("#lQr")){ov.remove();openQrPaste()}});
-  ov.querySelector("form").addEventListener("submit",loginBusy(ov,async e=>{e.preventDefault();
-    const id=idI.value.trim(),pw=pwI.value.trim();if(!id){err("이름(임원은 이메일)을 넣어 주세요");idI.focus();return}if(!pw){err("비밀번호를 넣어 주세요");pwI.focus();return}
-    S.remember=!!ov.querySelector("#f-lrem").checked;let r;
-    try{r=await call("login",id,pw)}catch(x){err(x.message);pwI.select();return}
-    if(r.kind==="staff"){storeEmail(r.email);S._copw=pw;if(S.remember!==false)try{localStorage.setItem("ya-copw",pw);localStorage.removeItem("ya-myname")}catch(_){}
-      ov.remove();await load(false,true);if(r.role==="team"&&TEAMS[r.team]&&canEnter(r.team))goDept(r.team);
-      toast(r.role==="co2"?"공동관리자2로 로그인했어요":r.role==="co"?"공동관리자1로 로그인했어요":"임원으로 로그인했어요");return}
-    (r.list||[]).forEach(x=>{storeTCode(x.pid,pw);storeWho(x.team,null)});if(S.remember!==false)try{localStorage.setItem("ya-myname",id)}catch(_){}
-    ov.remove();await load(false,true);const t=((r.list||[])[0]||{}).team;if(t&&canEnter(t))goDept(t);
-    toast(((r.list||[])[0]||{}).name+" 선생님으로 로그인했어요")}));
-}
+/* 로그인 창: 개인 비밀번호는 쓰지 않아요. 본인 전용 QR 링크로만 들어와요 (총관리자는 숨은 관리자 로그인) */
+function openLogin(){openQrPaste()}
 /* 붙여 넣은 QR 링크로 로그인 (PC, 아이폰 홈 화면 앱처럼 카메라로 찍기 어려울 때) */
 function openQrPaste(){
   const ov=document.createElement("div");ov.className="overlay";
-  ov.innerHTML=`<form class="sheet" role="dialog" aria-label="QR 링크로 로그인"><h3>QR 링크로 로그인</h3>
-    <p class="muted" style="margin:0;font-size:14px">관리자에게 받은 QR 로그인 링크를 붙여 넣으세요. 한 번 로그인하면 이 기기에서는 다음부터 바로 들어와요.</p>
+  ov.innerHTML=`<form class="sheet" role="dialog" aria-label="로그인"><h3>로그인</h3>
+    <p class="muted" style="margin:0;font-size:14px">관리자에게 받은 <b>본인 전용 QR 링크</b>를 붙여 넣으세요. 휴대폰은 링크를 누르거나 <b>기본 카메라</b>로 QR을 찍어도 돼요. 이 링크는 <b>기간 제한 없이 언제든</b> 다시 쓸 수 있고, 비밀번호는 필요 없어요.</p>
     <div class="form"><label class="full">링크<input id="f-qrl" type="url" autocomplete="off" autocapitalize="off" placeholder="받은 링크 전체를 붙여 넣기" required></label></div>
     <p class="err" id="f-qre" hidden style="color:var(--danger,#C0392B);margin:0;font-size:14px"></p>
+    <p style="margin:2px 0 0;font-size:13px;text-align:center"><button type="button" class="btn" data-ask="pw" style="font-size:13px;padding:4px 10px">링크를 잃어버렸나요? 관리자에게 요청하기</button></p>
     <div class="actions"><div class="spacer"></div><button type="button" class="btn" data-close>취소</button><button class="btn primary" type="submit">로그인</button></div></form>`;
   document.body.appendChild(ov);ov.querySelector("#f-qrl").focus();
   ov.addEventListener("click",e=>{if(e.target===ov||e.target.closest("[data-close]"))ov.remove()});
@@ -2808,22 +2799,23 @@ async function makeQr(spec){
   ov.innerHTML=`<div class="sheet" role="dialog" aria-label="QR 로그인"><h3>${self?"내 다른 기기 추가":"QR 로그인"}</h3>
     <p style="margin:0;font-size:15px;text-align:center"><b>${esc(r.label)}</b></p>
     ${svg?`<div style="background:#fff;border-radius:14px;padding:8px;width:min(260px,72vw);margin:10px auto 4px;line-height:0">${svg}</div>`:`<p class="muted" style="text-align:center">QR 그림을 불러오지 못했어요. 아래 링크를 보내 주세요.</p>`}
-    <p class="muted" style="margin:0;font-size:13px;text-align:center;line-height:1.6"><b>${esc(r.exp)}까지 한 번만</b> 쓸 수 있어요. 새로 만들면 전에 만든 QR은 쓸 수 없어요.${r.old?` <b>(전에 만든 QR ${r.old}개는 무효가 됐어요)</b>`:""} 선생님은 기기 1대, 관리자는 휴대폰 1대 + PC 1대까지예요.<br>${self?"다른 기기(휴대폰·PC)의 카메라로 찍거나 링크를 그 기기로 보내세요.":"휴대폰 <b>기본 카메라</b>로 찍거나, 링크를 <b>본인에게 1:1로</b> 보내 주세요. 단톡방에는 올리지 마세요."}</p>
+    <p class="muted" style="margin:0;font-size:13px;text-align:center;line-height:1.6">${r.perm?`이 링크는 <b>1회용이 아니에요.</b> <b>기간 제한 없이</b> 같은 링크로 몇 번이든 다시 로그인할 수 있어요.${r.old?` <b>(전에 만든 링크는 무효가 됐어요)</b>`:r.same?" 전에 만든 링크와 같은 링크예요.":""}`:`<b>${esc(r.exp)}까지 한 번만</b> 쓸 수 있어요. 새로 만들면 전에 만든 QR은 쓸 수 없어요.${r.old?` <b>(전에 만든 QR ${r.old}개는 무효가 됐어요)</b>`:""}`} 선생님은 기기 1대, 관리자는 휴대폰 1대 + PC 1대까지예요.<br>${self?"다른 기기(휴대폰·PC)의 카메라로 찍거나 링크를 그 기기로 보내세요.":"휴대폰 <b>기본 카메라</b>로 찍거나, 링크를 <b>본인에게 1:1로</b> 보내 주세요. 단톡방에는 올리지 마세요."}</p>
     <div style="margin-top:10px;word-break:break-all;font-size:12px;background:var(--ground);border:1px solid var(--line);border-radius:10px;padding:8px 10px;user-select:all;-webkit-user-select:all">${esc(r.url)}</div>
-    <div class="actions"><button class="btn" data-qr-copy>링크 복사</button>${navigator.share?`<button class="btn" data-qr-share>보내기</button>`:""}<div class="spacer"></div><button type="button" class="btn primary" data-close>닫기</button></div></div>`;
+    <div class="actions"><button class="btn" data-qr-copy>링크 복사</button>${navigator.share?`<button class="btn" data-qr-share>보내기</button>`:""}${r.perm?`<button class="btn danger" data-qr-renew>새 링크로 바꾸기</button>`:""}<div class="spacer"></div><button type="button" class="btn primary" data-close>닫기</button></div></div>`;
   document.body.appendChild(ov);
   ov.addEventListener("click",async e=>{if(e.target===ov||e.target.closest("[data-close]"))return ov.remove();
+    const rn=e.target.closest("[data-qr-renew]");if(rn){if(!rn.dataset.armed){rn.dataset.armed="1";rn.textContent="한 번 더 누르면 바꿔요";toast("링크가 새어 나갔을 때만 바꾸세요. 전에 보낸 링크는 쓸 수 없게 돼요");return}ov.remove();return makeQr({...spec,renew:true})}
     if(e.target.closest("[data-qr-copy]")){try{await navigator.clipboard.writeText(r.url);toast("링크를 복사했어요")}catch(_){toast("링크를 길게 눌러 복사하세요")}return}
-    if(e.target.closest("[data-qr-share]")){try{await navigator.share({title:"교육부 출석부 로그인",text:r.label+" 출석부 로그인 링크예요 ("+r.exp+"까지 한 번만 사용)",url:r.url})}catch(_){}}});
+    if(e.target.closest("[data-qr-share]")){try{await navigator.share({title:"교육부 출석부 로그인",text:r.label+" 출석부 로그인 링크예요 ("+(r.exp?r.exp+"까지 한 번만 사용":"본인 전용 · 언제든 다시 사용 가능")+")",url:r.url})}catch(_){}}});
 }
 /* 부서 선생님 고르기 → QR. 반 담임이면 그 반, 담임이 아니면 일정 탭만 열려요 */
 function openQrTeam(t){return openTchMgr(t)}
 function openTchMgr(t){
   const ov=document.createElement("div");ov.className="overlay";let list=null,q="";
-  const row=x=>`<div class="admin-row" data-qn="${esc(x.name)}"><b style="flex:1;min-width:0">${esc(x.name)}<br><span class="muted" style="font-size:12px;font-weight:400">${x.hasPw?"비밀번호 있음":"<span style=\"color:var(--danger,#C0392B)\">비밀번호 없음</span>"} · 기기 ${x.devs}대</span></b><button class="btn${x.hasPw?"":" primary"}" data-qr-pid="${esc(x.pid)}"${x.hasPw?` style="opacity:.45" title="비밀번호가 있어서 QR 없이 [로그인]으로 들어올 수 있어요"`:""}>QR</button>${x.hasPw?`<button class="btn danger" data-tr-pid="${esc(x.pid)}">비밀번호 초기화</button>`:""}</div>`;
-  const draw=()=>{const nopw=(list||[]).filter(x=>!x.hasPw).length;
+  const row=x=>`<div class="admin-row" data-qn="${esc(x.name)}"><b style="flex:1;min-width:0">${esc(x.name)}<br><span class="muted" style="font-size:12px;font-weight:400">기기 ${x.devs}대</span></b><button class="btn primary" data-qr-pid="${esc(x.pid)}">QR 보기</button></div>`;
+  const draw=()=>{
     ov.innerHTML=`<div class="sheet" role="dialog" aria-label="선생님 관리"><h3>${TEAMS[t].label} 선생님 관리</h3>
-    <p class="muted" style="margin:0;font-size:14px"><b>[QR]</b>을 만들어 선생님께 주세요. 반 담임이면 <b>그 반</b>이, 담임이 아니면 <b>일정 탭</b>만 열려요. 비밀번호가 있는 선생님은 QR 없이 [로그인]으로 들어올 수 있어서 [QR]이 흐리게 보여요. 임원(관리자로 등록된 분)은 여기 나오지 않고 [관리자 QR]에서 만들어요. 비밀번호를 잊었으면 <b>[비밀번호 초기화]</b> 뒤 새 QR을 주세요.${list&&nopw?` 아직 비밀번호가 없는 선생님 <b>${nopw}명</b>.`:""}</p>
+    <p class="muted" style="margin:0;font-size:14px"><b>[QR 보기]</b>를 누르면 그 선생님 전용 QR이 나와요. 이 QR은 <b>1회용이 아니고 기간 제한도 없어서</b> 선생님이 같은 링크로 언제든 다시 로그인할 수 있어요. 반 담임이면 <b>그 반</b>이, 담임이 아니면 <b>일정 탭</b>만 열려요. 임원(관리자로 등록된 분)은 여기 나오지 않고 [관리자 QR]에서 만들어요. 링크가 새어 나갔을 때만 QR 창의 <b>[새 링크로 바꾸기]</b>로 전 링크를 막아 주세요.</p>
     ${list&&list.length>8?`<input id="qrQ" type="search" placeholder="이름 검색" autocomplete="off" value="${esc(q)}" style="width:100%;box-sizing:border-box;height:40px;margin-top:10px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font-size:16px;background:var(--ground);color:var(--ink)">`:""}
     <div class="admin-list card" style="margin-top:8px">${list===null?`<p class="muted" style="margin:0">불러오는 중…</p>`:list.length?list.map(row).join(""):`<p class="muted" style="margin:0">교사 명단에 선생님이 없어요.</p>`}</div>
     <div class="actions"><div class="spacer"></div><button type="button" class="btn" data-close>닫기</button></div></div>`;
@@ -2852,8 +2844,8 @@ function openQrStaff(){
   const ov=document.createElement("div");ov.className="overlay";let list=null;
   const rl=x=>x.role==="admin"?"총관리자":x.role==="co"?"공동관리자1":x.role==="co2"?"공동관리자2":"임원"+(x.duty?"("+x.duty+")":"")+(TEAMS[x.team]?" · "+TEAMS[x.team].label:"");
   const draw=()=>{ov.innerHTML=`<div class="sheet" role="dialog" aria-label="관리자 QR 만들기"><h3>관리자 QR</h3>
-    <p class="muted" style="margin:0;font-size:14px">QR을 만들 관리자를 고르세요. 임원은 담당 부서로 들어와요. 비밀번호가 있는 관리자는 QR 없이 [로그인]에 이메일과 비밀번호로 들어올 수 있어서 [QR 만들기]가 흐리게 보여요. 비밀번호를 잊었으면 새 QR을 주세요(QR로 들어오면 비밀번호를 새로 정할 수 있어요).</p>
-    <div class="admin-list card" style="margin-top:8px">${list===null?`<p class="muted" style="margin:0">불러오는 중…</p>`:list.length?list.map(x=>`<div class="admin-row"><b style="flex:1;min-width:0">${esc(staffNm(x))}<br><span class="muted" style="font-size:12px;font-weight:400">${esc(rl(x))}${x.pos&&x.pos!==x.duty?" · "+esc(x.pos):""} · ${x.hasPw?"비밀번호 있음":"<span style=\"color:var(--danger,#C0392B)\">비밀번호 없음</span>"} · 기기 ${x.devs||0}대</span></b><button class="btn${x.hasPw?"":" primary"}" data-qr-staff="${esc(x.email)}"${x.hasPw?` style="opacity:.45" title="비밀번호가 있어서 QR 없이 [로그인]으로 들어올 수 있어요"`:""}>QR 만들기</button></div>`).join(""):`<p class="muted" style="margin:0">QR을 만들 수 있는 관리자가 없어요.</p>`}</div>
+    <p class="muted" style="margin:0;font-size:14px">QR을 볼 관리자를 고르세요. 임원은 담당 부서로 들어와요. 이 QR은 <b>1회용이 아니고 기간 제한도 없어서</b> 같은 링크로 언제든 다시 로그인할 수 있어요. 비밀번호는 쓰지 않아요.</p>
+    <div class="admin-list card" style="margin-top:8px">${list===null?`<p class="muted" style="margin:0">불러오는 중…</p>`:list.length?list.map(x=>`<div class="admin-row"><b style="flex:1;min-width:0">${esc(staffNm(x))}<br><span class="muted" style="font-size:12px;font-weight:400">${esc(rl(x))}${x.pos&&x.pos!==x.duty?" · "+esc(x.pos):""} · 기기 ${x.devs||0}대</span></b><button class="btn primary" data-qr-staff="${esc(x.email)}">QR 보기</button></div>`).join(""):`<p class="muted" style="margin:0">QR을 만들 수 있는 관리자가 없어요.</p>`}</div>
     <div class="actions"><div class="spacer"></div><button type="button" class="btn" data-close>닫기</button></div></div>`};
   draw();document.body.appendChild(ov);
   call("qrStaff").then(l=>{list=l||[];if(ov.isConnected)draw()}).catch(e=>{toast(e.message);ov.remove()});
@@ -2875,64 +2867,19 @@ function openQrDevs(){
       if(x.me){setDevToks(devToks().filter(t=>t.split(".")[0]!==x.id));ov.remove();load();toast("이 기기의 QR 로그인을 해제했어요");return}
       toast("해제했어요");reload()}catch(err){alertBox("해제하지 못했어요",err.message)}});
 }
-/* 비밀번호 로그인 → 기기 등록: 이름+개인 비밀번호로 들어오면 이 기기를 등록하고(1인 휴대폰 1대 + PC 1대) 비밀번호는 기기에서 지워요.
- * QR로 들어왔는데 개인 비밀번호가 없으면 만들라고 물어요 (앱을 열 때마다, 만들 때까지) */
+/* 개인 비밀번호는 쓰지 않아요. 로그인은 본인 전용 QR 링크로만 해요 (기기 등록은 링크를 열 때 서버가 해요) */
 function storedTCodes(){let c={...(S._tcodes||{})};try{c={...c,...(JSON.parse(localStorage.getItem("ya-tcodes")||"null")||{})}}catch(_){}return c}
 function dropTCodes(pids){const k={...(S._tcodes||{})};pids.forEach(p=>delete k[p]);S._tcodes=k;try{const c=JSON.parse(localStorage.getItem("ya-tcodes")||"{}")||{};pids.forEach(p=>delete c[p]);if(Object.keys(c).length)localStorage.setItem("ya-tcodes",JSON.stringify(c));else localStorage.removeItem("ya-tcodes")}catch(_){}}
 let bindBusy=false,pwAsked=false;
 async function afterBoot(){
-  const me=Object.values(S.hrMe||{}),tc=storedTCodes();
-  /* 이미 기기로 들어온 선생님의 비밀번호는 기기에 둘 필요가 없어요 */
-  const dup=Object.keys(tc).filter(pid=>me.some(m=>m.dev&&m.pid===pid));if(dup.length)dropTCodes(dup);
-  const need=Object.keys(tc).filter(pid=>me.some(m=>!m.dev&&m.own&&m.pid===pid));
-  let cp="";try{cp=localStorage.getItem("ya-copw")||S._copw||""}catch(_){cp=S._copw||""}
-  const dropCo=()=>{S._copw="";try{localStorage.removeItem("ya-copw")}catch(_){}};
-  if(cp&&S.staffMe&&S.staffMe.dev)dropCo();   /* QR 기기로 들어왔으면 비밀번호는 기기에 둘 필요가 없어요 */
-  const needCo=!!(cp&&S.staffMe&&!S.staffMe.dev);
-  if((need.length||needCo)&&!bindBusy&&S.remember!==false){bindBusy=true;
-    try{const r=await call("devBind");if(r&&r.tok){addDevTok(r.tok);dropTCodes(need);if(needCo)dropCo();if(r.gone)toast("선생님은 기기 1대, 관리자는 휴대폰 1대 + PC 1대까지라서 전에 쓰던 "+r.gone+"은(는) 로그인이 풀렸어요");bindBusy=false;return load(true)}}catch(_){}
-    bindBusy=false}
-  if(pwAsked)return;
-  if(S.staffMe&&S.staffMe.dev&&!S.staffMe.hasPw){pwAsked=true;const go=()=>{if(document.querySelector(".overlay"))return setTimeout(go,800);if(S.staffMe&&S.staffMe.dev&&!S.staffMe.hasPw)openStaffPw(true)};setTimeout(go,600);return}
-  const t=Object.keys(S.hrMe||{}).find(k=>S.hrMe[k].dev&&!S.hrMe[k].hasPw);if(!t)return;
-  pwAsked=true;const go=()=>{if(document.querySelector(".overlay"))return setTimeout(go,800);const m=(S.hrMe||{})[t];if(m&&m.dev&&!m.hasPw)openMyTCode(t,"",true)};setTimeout(go,600);
+  /* 개인 비밀번호는 쓰지 않아요. 예전에 이 기기에 남아 있던 개인 비밀번호는 조용히 지워요 */
+  try{localStorage.removeItem("ya-copw");localStorage.removeItem("ya-tcodes");localStorage.removeItem("ya-myname")}catch(_){}
+  S._copw="";S._tcodes={};
 }
 /* 공동관리자·임원 본인 비밀번호 (QR로 등록된 기기에서는 지금 비밀번호 없이 정할 수 있어요) */
-const staffPwCard=()=>{const m=S.staffMe;if(!m)return "";
-  return `<details class="fold" data-fold="mycode"${foldOpen("mycode")?" open":""}><summary><h2 class="sec">내 비밀번호</h2><span class="fold-sum">비밀번호 만들기 · 변경</span></summary><div class="card admin-list"><div class="admin-row"><b>${esc(staffNm(m))}</b><span class="code none">${m.role==="co2"?"공동관리자2":m.role==="co"?"공동관리자1":"임원"+(TEAMS[m.team]?" · "+TEAMS[m.team].label:"")}${m.pos?" · "+esc(m.pos):""}${m.dev?" (QR로 로그인됨)":""}</span><button class="btn primary" id="staffPwOpen">${m.hasPw?"내 비밀번호 변경":"내 비밀번호 만들기"}</button></div></div></details>`};
-function openStaffPw(force){
-  const m=S.staffMe;if(!m){toast("QR이나 개인 비밀번호로 로그인한 뒤에 만들 수 있어요");return}
-  const dev=!!m.dev,needOld=!dev&&m.hasPw;
-  const ov=document.createElement("div");ov.className="overlay";
-  ov.innerHTML=`<form class="sheet" role="dialog" aria-label="내 비밀번호"><h3>${force?"내 비밀번호를 만들어 주세요":m.hasPw?"내 비밀번호 변경":"내 비밀번호 만들기"}</h3>
-    <p class="muted" style="margin:0;font-size:14px">${force?"<b>"+esc(m.name)+"</b>님, QR로 로그인하셨어요. ":""}휴대폰을 바꾸거나 브라우저 기록을 지웠을 때는 [로그인]에서 <b>이메일과 이 비밀번호</b>로 들어와요.${dev?" 이 기기는 QR로 등록되어 있어서 지금 비밀번호 없이 정할 수 있어요.":""} 한 사람당 휴대폰 1대 + PC 1대까지 쓸 수 있어요.</p>
-    <p class="muted" style="margin:8px 0 0;font-size:13px">※ <b>QR은 1회성</b>이에요. 기기 등록과 비밀번호 만들기에만 쓰고, 그 뒤로는 이 비밀번호로 들어와요.</p>
-    <div class="form">${needOld?`<label class="full">지금 쓰는 비밀번호<input id="f-sp0" type="password" autocomplete="current-password" maxlength="30" required></label>`:""}
-    <label class="full">새 비밀번호 (${PW_HINT}, 대소문자 구분 없음)<input id="f-sp1" type="password" autocomplete="new-password" autocapitalize="off" maxlength="30" required></label>
-    <label class="full">새 비밀번호 한 번 더<input id="f-sp2" type="password" autocomplete="new-password" autocapitalize="off" maxlength="30" required></label></div>
-    <p class="err" id="spErr" hidden></p>
-    <div class="actions"><div class="spacer"></div>${force?"":`<button type="button" class="btn" data-close>취소</button>`}<button class="btn primary" type="submit">${m.hasPw?"변경":"만들기"}</button></div></form>`;
-  document.body.appendChild(ov);(ov.querySelector("#f-sp0")||ov.querySelector("#f-sp1")).focus();
-  const err=t=>{const el=ov.querySelector("#spErr");el.textContent=t;el.hidden=false};
-  ov.addEventListener("click",e=>{if(ov.dataset.busy)return;if((!force&&e.target===ov)||e.target.closest("[data-close]"))ov.remove()});
-  ov.querySelector("form").addEventListener("submit",loginBusy(ov,async()=>{
-    ov.querySelector("#spErr").hidden=true;
-    const o=(ov.querySelector("#f-sp0")||{}).value||"",v=ov.querySelector("#f-sp1").value.trim(),v2=ov.querySelector("#f-sp2").value.trim();
-    if(!PW_RULE.test(v)){err("새 비밀번호는 "+PW_HINT+"이에요");return}
-    if(v.toLowerCase()!==v2.toLowerCase()){err("두 비밀번호가 달라요. 다시 확인해 주세요");return}
-    let ok=false;
-    try{await call("staffPw",v,o);ok=true}
-    catch(x){
-      if(x.net&&!m.hasPw){try{await load(true);ok=!!(S.staffMe&&S.staffMe.hasPw)}catch(_){}}
-      if(!ok){err(x.message+(x.net?" 연결이 불안정해요. 잠시 뒤 다시 눌러 주세요.":""));return}
-    }
-    if(!dev){S._copw=v;try{if(localStorage.getItem("ya-copw"))localStorage.setItem("ya-copw",v)}catch(_){}}
-    S.staffMe={...S.staffMe,hasPw:true};
-    ov.remove();render();
-    toast(m.hasPw?"비밀번호를 바꿨어요":"비밀번호를 만들었어요. 다른 기기에서는 이메일과 이 비밀번호로 들어오세요");
-    load(true);
-  },"비밀번호를 저장하는 중이에요…","저장이 끝날 때까지 버튼을 다시 누르지 말고 기다려 주세요","저장 중…"));
-}
+/* 개인 비밀번호 만들기·변경은 쓰지 않아요 */
+const staffPwCard=()=>"";
+function openStaffPw(){}
 document.addEventListener("click",async e=>{
   if(e.target.closest("#staffPwOpen"))return openStaffPw();
 });
@@ -2946,12 +2893,12 @@ const qrCntTag=(k,noFetch)=>{
   if(!noFetch&&Date.now()-qrCntAt>60000){qrCntAt=Date.now();setTimeout(()=>call("qrCounts").then(setQrCnt).catch(()=>{}),0)}
   const t=qrCntTxt(k);return `<span class="qr-cnt tag" data-k="${k}" style="margin-left:6px;font-size:12px" title="QR로 기기를 등록한 사람 / 전체"${t?"":" hidden"}>${t}</span>`};
 function setQrCnt(c){qrCnt={...(qrCnt||{}),...(c||{})};qrCntAt=Date.now();document.querySelectorAll(".qr-cnt").forEach(el=>el.outerHTML=qrCntTag(el.dataset.k,true))}
-const qrBody=ts=>`<p class="muted" style="font-size:13px;margin:0 0 10px"><b>먼저 선생님이 부서 명단에 교사로 등록되어 있어야</b> [선생님 관리]에 나와요. 단, 임원으로 등록된 사람은 [선생님 관리]에 나오지 않고, ${S.staffMgr?"아래 임원 명단의 [QR]로 만들어요":S.isAdmin?"아래 [관리자 QR 만들기]로 만들어요":"임원 QR은 총관리자나 공동관리자에게 받아요"}. [선생님 관리]에서 선생님마다 QR을 만들고, 비밀번호가 있는지·기기가 몇 대인지 보고, 잊은 비밀번호를 초기화해요. 한 번 QR을 찍은 기기는 다음부터 바로 들어와요. QR은 <b>24시간 동안 한 번만</b> 쓸 수 있어요. 선생님은 휴대폰·PC 상관없이 <b>기기 1대</b>, 관리자(관리자를 겸하는 선생님 포함)는 <b>휴대폰 1대 + PC 1대</b>까지 쓸 수 있어서, 새 기기를 등록하면 이전 기기는 저절로 해제돼요.</p>
-    <div class="card admin-list">${ts.map(t=>`<div class="admin-row"><b>${TEAMS[t].label}${qrCntTag(t)}</b><span class="code none">QR · 비밀번호 초기화</span><button class="btn primary" data-qr-team="${t}">선생님 관리</button></div>`).join("")}
+const qrBody=ts=>`<p class="muted" style="font-size:13px;margin:0 0 10px"><b>먼저 선생님이 부서 명단에 교사로 등록되어 있어야</b> [선생님 관리]에 나와요. 단, 임원으로 등록된 사람은 [선생님 관리]에 나오지 않고, ${S.staffMgr?"아래 임원 명단의 [QR]로 만들어요":S.isAdmin?"아래 [관리자 QR 만들기]로 만들어요":"임원 QR은 총관리자나 공동관리자에게 받아요"}. [선생님 관리]에서 선생님마다 QR을 보고 기기가 몇 대인지 봐요. 한 번 QR을 찍은 기기는 다음부터 바로 들어와요. 개인 QR은 <b>1회용이 아니고 기간 제한도 없어서</b> 같은 링크로 언제든 다시 로그인할 수 있어요. 링크가 새어 나갔을 때만 QR 창의 [새 링크로 바꾸기]로 막아요. 비밀번호는 쓰지 않아요. 선생님은 휴대폰·PC 상관없이 <b>기기 1대</b>, 관리자(관리자를 겸하는 선생님 포함)는 <b>휴대폰 1대 + PC 1대</b>까지 쓸 수 있어서, 새 기기를 등록하면 이전 기기는 저절로 해제돼요.</p>
+    <div class="card admin-list">${ts.map(t=>`<div class="admin-row"><b>${TEAMS[t].label}${qrCntTag(t)}</b><span class="code none">QR · 기기</span><button class="btn primary" data-qr-team="${t}">선생님 관리</button></div>`).join("")}
     ${S.isAdmin&&!S.staffMgr?`<div class="admin-row"><b>관리자${qrCntTag("s")}</b><span class="code none">${S.isAdmin&&!S.isCo?"임원·공동관리자":"임원"}</span><button class="btn primary" id="qrStaffOpen">관리자 QR 만들기</button></div>`:""}
     <div class="admin-row"><b>로그인 기기${qrCntTag("d")}</b><span class="code none">QR로 등록된 기기 보기·해제</span><button class="btn" id="qrDevOpen">기기 관리</button></div></div>`;
 const qrCard=()=>{const ts=qrTeams();if(!ts.length||S.staffMgr)return "";
-  return `<details class="fold" data-fold="qr"${foldOpen("qr")?" open":""}><summary><h2 class="sec">선생님 로그인 관리${qrCntTag("d")}</h2><span class="fold-sum">QR · 개인 비밀번호 · 기기</span></summary>${qrBody(ts)}</details>`};
+  return `<details class="fold" data-fold="qr"${foldOpen("qr")?" open":""}><summary><h2 class="sec">선생님 로그인 관리${qrCntTag("d")}</h2><span class="fold-sum">QR · 기기</span></summary>${qrBody(ts)}</details>`};
 function forgetDevice(msg){revokeMyDevs();try{["ya-relogin","ya-admin","ya-email","ya-copw","ya-codes","ya-gcodes","ya-tcodes","ya-scodes","ya-who","ya-tk","ya-photos",BOOT_KEY].concat(Object.keys(TEAMS).flatMap(t=>["ya-ev-"+t,"ya-lib-"+t])).forEach(k=>localStorage.removeItem(k))}catch(_){}S._admin="";S._email="";S._copw="";S._codes={};S._gcodes={};S._tcodes={};S._scodes={};S._who={};S.hrMe={};S._tk={};S.photos=new Map();S.view="home";S.book=null;load(false,true);toast(msg||"이 기기에 기억된 번호와 로그인을 지웠어요")}
 /* 로그아웃: 로그인은 끝내지만, '이 기기에서 기억하기'로 들어왔다면 이메일·번호를 이 기기에만 남겨 다시 로그인할 때 미리 채워요 */
 const reLogin=()=>{try{return JSON.parse(localStorage.getItem("ya-relogin")||"{}")||{}}catch(_){return {}}};
@@ -3128,8 +3075,8 @@ async function applyMoves(list,onProgress){
   try{await S.db.batch(list.map(([id,body])=>["people/"+id,body]));onProgress(list.length,Math.max(1,list.length));return []}
   catch(e){console.error(e);toast(e.message);await load();return list.map(x=>x[0])}
 }
-/* 큰 작업(연말 등반) 전 확인: 임원은 본인 개인 비밀번호 */
-const needsCode=t=>!S.isAdmin;
+/* 큰 작업(연말 등반) 전 확인: 개인 비밀번호를 쓰지 않아서 따로 묻지 않아요 */
+const needsCode=t=>false;   /* 개인 비밀번호를 쓰지 않아서 확인 칸이 없어요 */
 async function codeOk(t,ov){
   if(!needsCode(t))return true;
   const inp=ov.querySelector("#f-pcode"),er=ov.querySelector("#pcodeErr");const code=inp.value.trim();
@@ -3181,7 +3128,7 @@ function openPromotion(t){
   const order=promoGroups(t,plan);
   const last=TEAMS[t].groups[TEAMS[t].groups.length-1].slice();last[1]=stepLabel(t,last[0]).slice(TEAMS[t].short.length+1);const nx=nextStep(t,last[0]);
   const dest=nx==="grad"?"졸업 처리되어 명단에서 숨겨져요":`<b>${esc(TEAMS[nx[0]].label)} ${esc(stepLabel(nx[0],nx[1]).slice(TEAMS[nx[0]].short.length+1))}</b>(으)로 올라가요`;
-  const intro=`${esc(TEAMS[t].label)} 재적 <b id="pCount">${plan.length}</b>명이 ${isFlex(t)?"한 살씩":"한 학년씩"} 올라가요. ${esc(last[1])}은(는) ${dest}. 교사 명단은 그대로이고, ${liveRuns(promoRec(t)).length?"이미 한 번 등반해서 반 담임 지정은 그대로 둬요.":"<b>반 담임 지정은 모두 비워져요</b>(새 학년도 담임을 다시 지정해 주세요. 담임으로 지정하면 그 선생님 로그인으로 새 반이 저절로 열려요). 선생님 개인 비밀번호는 그대로이고, 새로 지정된 반으로 들어가요."}`
+  const intro=`${esc(TEAMS[t].label)} 재적 <b id="pCount">${plan.length}</b>명이 ${isFlex(t)?"한 살씩":"한 학년씩"} 올라가요. ${esc(last[1])}은(는) ${dest}. 교사 명단은 그대로이고, ${liveRuns(promoRec(t)).length?"이미 한 번 등반해서 반 담임 지정은 그대로 둬요.":"<b>반 담임 지정은 모두 비워져요</b>(새 학년도 담임을 다시 지정해 주세요. 담임으로 지정하면 그 선생님 로그인으로 새 반이 저절로 열려요). 선생님의 QR 로그인 링크는 그대로이고, 새로 지정된 반으로 들어가요."}`
     +(isFlex(t)?`<br>반은 그대로예요. 새 반이 필요하면 등반 뒤 [명단 → 반 배정]에서 옮겨 주세요.`:"");
   const na=noAgeKids(t);
   const warn=(na.length?`<p class="err">나이가 적혀 있지 않은 ${na.length}명은 등반에서 빠져요: ${na.slice(0,6).map(p=>esc(p.name)).join(", ")}${na.length>6?" …":""}. 명단에서 나이를 먼저 적어 주세요.</p>`:"")+(promoDone(t)?`<p class="err">이미 ${y}년 연말 ${esc(TEAMS[t].short)} 등반을 했어요. 지금 남은 대상은 그 뒤에 들어온 학생들이에요.</p>`:"");
@@ -3364,52 +3311,16 @@ function renderPromoAdmin(){
         ${done.length?`<p class="muted" style="font-size:12px;margin:10px 0 0">${promoYear()}년 연말에 등반한 학생 ${done.reduce((a,m)=>a+m.n,0)}명 · 이름을 누르면 그 학생만 되돌리고 등반에서 빼요</p><div class="move-list">${done.map(m=>promoMoveRow(m,t,"data-pundo")).join("")}</div>`:""}
         ${todo.length||done.length||promoSkipped(t).length?`<div style="display:flex;justify-content:flex-end;margin-top:8px"><button class="btn" data-promo-xlsx="${t}">${esc(TEAMS[t].short)} 명단 엑셀로 내려받기</button></div>`:""}</details>`}).join("")}</div></details>`;
 }
-function openMyTCode(t,old,force){
-  const me=(S.hrMe||{})[t];if(!me){toast("본인 이름으로 로그인한 뒤에 만들 수 있어요");return}
-  const dev=!!me.dev,has=dev?!!me.hasPw:me.own;
-  const ov=document.createElement("div");ov.className="overlay";
-  ov.innerHTML=`<form class="sheet" role="dialog" aria-label="내 비밀번호"><h3>${force?"내 비밀번호를 만들어 주세요":esc(me.name)+" 선생님 "+(has?"비밀번호 변경":"비밀번호 만들기")}</h3>
-    <p class="muted" style="margin:0;font-size:14px">${dev?(force?"<b>"+esc(me.name)+" 선생님</b>, QR로 로그인하셨어요. ":"")+"휴대폰을 바꾸거나 브라우저 기록을 지웠을 때는 메인 화면의 [로그인]에서 <b>이름과 이 비밀번호</b>로 들어와요. 이 기기는 QR로 등록되어 있어서 지금 비밀번호 없이 "+(has?"새로 정할":"만들")+" 수 있어요. 선생님은 휴대폰·PC 상관없이 기기 1대만 쓸 수 있어요.":me.own?"본인 비밀번호를 바꿔요.":"나만 쓰는 비밀번호를 만들어요. 만든 뒤에는 메인 화면에서 이 비밀번호만 넣으면 바로 "+esc(me.name)+" 선생님으로 들어와요."} 잊으면 임원에게 초기화를 부탁하세요.</p>
-    <p class="muted" style="margin:8px 0 0;font-size:13px">※ <b>QR은 1회성</b>이에요. 기기 등록과 비밀번호 만들기에만 쓰고, 그 뒤로는 이 비밀번호로 들어와요.</p>
-    <div class="form"><label class="full"${dev?" hidden":""}>지금 쓰는 비밀번호<input id="f-mt0" type="password" autocomplete="off" autocapitalize="off" maxlength="30"${dev?"":" required"}></label>
-    <label class="full">새 비밀번호 (${PW_HINT}, 대소문자 구분 없음)<input id="f-mt1" type="password" autocomplete="new-password" autocapitalize="off" maxlength="30" required></label>
-    <label class="full">새 비밀번호 한 번 더<input id="f-mt2" type="password" autocomplete="new-password" autocapitalize="off" maxlength="30" required></label></div>
-    <p class="err" id="mtErr" hidden></p>
-    <div class="actions"><div class="spacer"></div>${force?"":`<button type="button" class="btn" data-close>취소</button>`}<button class="btn primary" type="submit">${has?"변경":"만들기"}</button></div></form>`;
-  document.body.appendChild(ov);
-  const o=ov.querySelector("#f-mt0"),a=ov.querySelector("#f-mt1"),b=ov.querySelector("#f-mt2");
-  if(old){o.value=old;a.focus()}else if(dev)a.focus();else o.focus();
-  const err=m=>{const el=ov.querySelector("#mtErr");el.textContent=m;el.hidden=false};
-  ov.addEventListener("click",e=>{if(ov.dataset.busy)return;if((!force&&e.target===ov)||e.target.closest("[data-close]"))ov.remove()});
-  ov.querySelector("form").addEventListener("submit",loginBusy(ov,async()=>{
-    const v=a.value.trim(),ov0=o.value.trim();ov.querySelector("#mtErr").hidden=true;
-    if(!ov0&&!dev){err("지금 쓰는 비밀번호를 먼저 적어 주세요");o.focus();return}
-    if(!PW_RULE.test(v)){err("새 비밀번호는 "+PW_HINT+"으로 적어 주세요");a.select();return}
-    if(ov0&&v.toLowerCase()===ov0.toLowerCase()){err("지금 비밀번호와 같아요. 다른 비밀번호로 정해 주세요");a.select();return}
-    if(v.toLowerCase()!==b.value.trim().toLowerCase()){err("두 비밀번호가 달라요. 다시 확인해 주세요");b.select();return}
-    let ok=false;
-    try{await call("changeMyCode",t,{code:v,old:ov0});ok=true}
-    catch(x){
-      if(x.net&&!has){ /* 응답만 못 받았고 실제로는 저장됐을 수 있어요: 서버 상태로 확인 */
-        try{await load(true);ok=!!((S.hrMe||{})[t]||{}).hasPw}catch(_){}
-      }
-      if(!ok){err(x.message+(x.net?" 연결이 불안정해요. 잠시 뒤 다시 눌러 주세요.":""));if(/지금/.test(x.message))o.select();return}
-    }
-    if(!dev)storeTCode(me.pid,v);storeWho(t,null);
-    S.hrMe={...S.hrMe,[t]:{...(S.hrMe[t]||me),hasPw:true,own:true}};
-    ov.remove();render();
-    toast(has?"비밀번호를 바꿨어요":dev?"비밀번호를 만들었어요. 다른 기기에서는 이름과 이 비밀번호로 들어오세요":"비밀번호를 만들었어요. 다음부터 이 비밀번호로 들어오세요");
-    load(true); /* 기다리지 않고 뒤에서 새로고침 */
-  },"비밀번호를 저장하는 중이에요…","저장이 끝날 때까지 버튼을 다시 누르지 말고 기다려 주세요","저장 중…"));
-}
+/* 선생님 개인 비밀번호 만들기·변경은 쓰지 않아요 */
+function openMyTCode(){}
 /* ---------- 관리자에게 요청하기 (로그인 화면) : 총관리자에게 메일·텔레그램으로 보내요 (무료) ---------- */
 function openAskAdmin(kind,email,team){
   const ov=document.createElement("div");ov.className="overlay";
   const tm=team||(Object.keys(S.scope||{})[0])||"";
   ov.innerHTML=`<form class="sheet" role="dialog" aria-label="관리자에게 요청하기"><h3>관리자에게 요청하기</h3>
-    <p class="muted" style="margin:0;font-size:14px">이메일 등록이나 비밀번호·번호 문제를 적어 보내면 총관리자에게 메일로 전달돼요. 답을 받을 이메일이나 연락처를 꼭 적어 주세요.</p>
+    <p class="muted" style="margin:0;font-size:14px">이메일 등록이나 로그인 링크 문제를 적어 보내면 총관리자에게 메일로 전달돼요. 답을 받을 이메일이나 연락처를 꼭 적어 주세요.</p>
     <div class="form">
-      <label class="full">요청 종류<select id="f-akd"><option value="email">이메일 등록 요청</option><option value="pw">비밀번호·번호 분실/오류</option><option value="etc">기타 문의</option></select></label>
+      <label class="full">요청 종류<select id="f-akd"><option value="email">이메일 등록 요청</option><option value="pw">로그인 링크 분실/오류</option><option value="etc">기타 문의</option></select></label>
       <label>부서<select id="f-atm"><option value="">부서 선택</option>${Object.entries(TEAMS).map(([t,x])=>`<option value="${t}" ${t===tm?"selected":""}>${x.label}</option>`).join("")}<option value="co">공동관리자</option></select></label>
       <label>직책<input id="f-apos" maxlength="30" placeholder="예: 팀장, 담임, 교사"></label>
       <label class="full">이름<input id="f-anm" maxlength="30" autocomplete="name" required></label>
@@ -3604,7 +3515,7 @@ function hardRefresh(){
 function renderHome(){
   const k=S.date;
   let h=(onOfficialUrl()?"":`<div class="notice" style="margin:0 0 12px"><b>예전 주소로 열려 있어요.</b> 바뀐 내용이 보이지 않으면 새 주소로 여세요.<div style="margin-top:8px"><a class="btn primary" href="${OFFICIAL_URL}" target="_top" rel="noopener">↻ 새 주소로 새로고침</a></div></div>`)
-    +`<div class="home-intro"><div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><p class="yr num">${k.slice(0,4)}년</p>${!(S.isAdmin||isHrOnly()||isTeamMgr())?`<button class="btn primary" id="loginOpen" style="flex:none">로그인</button>`:""}</div>${S.isAdmin||isHrOnly()||isTeamMgr()?"":`<p>오른쪽 [로그인]을 누르고 <b>이름</b>(임원은 <b>이메일</b>)과 <b>내 비밀번호</b>를 넣어 주세요. 처음이면 받은 <b>QR</b>을 카메라로 찍으세요.</p>`}</div>`;
+    +`<div class="home-intro"><div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><p class="yr num">${k.slice(0,4)}년</p>${!(S.isAdmin||isHrOnly()||isTeamMgr())?`<button class="btn primary" id="loginOpen" style="flex:none">로그인</button>`:""}</div>${S.isAdmin||isHrOnly()||isTeamMgr()?"":`<p>관리자에게 받은 <b>본인 전용 QR</b>을 휴대폰 <b>기본 카메라</b>로 찍거나, 오른쪽 [로그인]에 받은 <b>링크</b>를 붙여 넣어 주세요. 비밀번호는 필요 없어요.</p>`}</div>`;
   /* 임원·담임은 번호로 들어간 부서만 보여요 (다른 부서는 이 기기 번호를 지우면 다시 보여요). 하나뿐이면 크게 */
   const homeDepts=Object.entries(TEAMS).filter(([t])=>!myDepts().length||myDepts().includes(t));
   h+=`<div class="dept-grid${homeDepts.length===1?" solo":""}">`;
@@ -3620,7 +3531,7 @@ function renderHome(){
   if(!S.isAdmin&&S.ready)for(const t of Object.keys(TEAMS).filter(t=>canEnter(t)&&((S.scope||{})[t]||{}).level==="dept"))h+=renderClassSummary(t);
   /* 반 담임 사용 설명서: 접기 기능, 기본은 접힘 */
   h+=`<details class="fold" data-fold="guide"${foldOpen("guide")?" open":""} style="margin-top:12px"><summary><h2 class="sec">${guideName()}</h2></summary><div class="a2hs"><svg viewBox="0 0 24 24"><path d="M5 4.5h9a3 3 0 013 3v12H8a3 3 0 01-3-3z"/><path d="M5 16.5a3 3 0 013-3h9"/><path d="M9 8h5M9 11h3"/></svg>
-    <div class="tx"><b>${guideName()}</b><span>${onlySub()?"이름과 비밀번호로 들어가 일정·자료실 보는 방법":"이름과 비밀번호로 들어가 출석·메모·전화·자료실 쓰는 방법"}</span></div><button class="btn" id="guideOpen">보기</button></div></details>`;
+    <div class="tx"><b>${guideName()}</b><span>${onlySub()?"QR 링크로 들어가 일정·자료실 보는 방법":"QR 링크로 들어가 출석·메모·전화·자료실 쓰는 방법"}</span></div><button class="btn" id="guideOpen">보기</button></div></details>`;
   if(showA2hs())h+=`<div class="a2hs"><svg viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.2"/><path d="M12 8.5v6M9 11.5h6"/><path d="M10.5 18.5h3"/></svg>
     <div class="tx"><b>홈 화면에 바로가기 추가</b><span>휴대폰 홈 화면에 아이콘을 만들어 앱처럼 열어요</span></div>
     <button class="btn primary" id="a2hsOpen">추가하기</button><button class="x" id="a2hsHide" aria-label="이 안내 닫기">×</button></div>`;
@@ -3631,7 +3542,7 @@ function renderHome(){
   }
   {const mine=Object.keys(TEAMS).filter(t=>!S.isAdmin&&((S.scope||{})[t]||{}).level==="dept");
     if(mine.length)h+=rptCard();
-    const hrT=S.isAdmin?[]:Object.keys(TEAMS).filter(t=>["grade","sub"].includes(((S.scope||{})[t]||{}).level));
+    const hrT=[];   /* 개인 비밀번호 칸은 쓰지 않아요 */
     if(hrT.length)h+=`<details class="fold" data-fold="mycode"${foldOpen("mycode")?" open":""}><summary><h2 class="sec">내 비밀번호</h2><span class="fold-sum">비밀번호 만들기 · 변경</span></summary><div class="card admin-list">${hrT.map(t=>{const me=(S.hrMe||{})[t];
       return `<div class="admin-row"><b>${TEAMS[t].label}</b>${me&&me.dev?`<span class="code none">${esc(me.name)} 선생님 (QR로 로그인됨)</span><button class="btn primary" data-mytcode="${t}">${me.hasPw?"내 비밀번호 변경":"내 비밀번호 만들기"}</button>`:me?`<span class="code none">${esc(me.name)} 선생님으로 로그인됨</span><button class="btn primary" data-mytcode="${t}">${me.own?"내 비밀번호 변경":"내 비밀번호 만들기"}</button>`:""}</div>`}).join("")}</div></details>`}
   h+=staffPwCard()+qrCard();
@@ -3659,22 +3570,21 @@ function renderStaff(){
   const rl=x=>x.role==="admin"?"총관리자":x.role==="co"?"공동관리자1":x.role==="co2"?"공동관리자2":"임원"+(x.duty?"("+x.duty+")":"");
   const teams=mgrTeams();
   const G=([...[...new Set(L.filter(x=>x.role==="team").map(x=>TEAMS[x.team]?x.team:""))].sort((a,b)=>oi(a)-oi(b)).map(t=>["team-"+(t||"none"),(t?TEAMS[t].label:"부서 미지정")+" 임원",L.filter(x=>x.role==="team"&&(TEAMS[x.team]?x.team:"")===t)]),["mgr","총관리자·공동관리자",L.filter(x=>x.role!=="team")]]).filter(g=>g[2].length),gOpen=G.some(g=>!!S.fold["staff-"+g[0]]);
-  const row=x=>`<div class="admin-row"><b>${esc(staffNm(x))}</b><span class="tag ${x.role==="admin"?"admin":x.role==="co"||x.role==="co2"?"new":"role"}">${rl(x)}</span>${x.pos&&x.pos!==x.duty?`<span class="tag admin">${esc(x.pos)}</span>`:""}${x.role==="team"?`<span class="tag ${x.team?"role":"new"}">${x.team&&TEAMS[x.team]?esc(TEAMS[x.team].label):"부서 미지정"}</span>`:""}<span class="code none" style="letter-spacing:0;word-break:break-all">${esc(x.email)}${x.role==="admin"?"":`<br><span style="font-size:12px">${x.hasPw?"비밀번호 있음":`<span style="color:var(--danger,#C0392B)">비밀번호 없음</span>`} · 기기 ${x.devs||0}대</span>`}</span>${x.role!=="admin"&&(full?(!S.isCo||x.role==="team"):canMngStaff(x))?`<button class="btn${x.hasPw?"":" primary"}" data-qr-staff="${esc(x.email)}"${x.hasPw?` style="opacity:.45" title="비밀번호가 있어서 QR 없이 [로그인]으로 들어올 수 있어요"`:""}>QR</button>`:""}${canMngStaff(x)?`<button class="btn" data-staff-edit="${esc(x.email)}">수정</button><button class="btn danger" data-staff-del="${esc(x.email)}">삭제</button>`:""}</div>`;
-  return `<details class="fold" data-fold="staff"${S.fold.staff?" open":""}><summary><h2 class="sec">선생님 로그인 관리 · 임원 등록</h2><span class="fold-sum">QR · 비밀번호 · 기기</span></summary>${qrTeams().length?`<h3 style="margin:4px 0 8px;font-size:15px">선생님 로그인 관리${qrCntTag("d")}</h3>${qrBody(qrTeams())}`:""}<h3 style="margin:14px 0 8px;font-size:15px">${full?"임원·공동관리자 등록":"임원 등록"}${qrCntTag("s")}</h3><div class="card">
+  const row=x=>`<div class="admin-row"><b>${esc(staffNm(x))}</b><span class="tag ${x.role==="admin"?"admin":x.role==="co"||x.role==="co2"?"new":"role"}">${rl(x)}</span>${x.pos&&x.pos!==x.duty?`<span class="tag admin">${esc(x.pos)}</span>`:""}${x.role==="team"?`<span class="tag ${x.team?"role":"new"}">${x.team&&TEAMS[x.team]?esc(TEAMS[x.team].label):"부서 미지정"}</span>`:""}<span class="code none" style="letter-spacing:0;word-break:break-all">${esc(x.email)}${x.role==="admin"?"":`<br><span style="font-size:12px">기기 ${x.devs||0}대</span>`}</span>${x.role!=="admin"&&(full?(!S.isCo||x.role==="team"):canMngStaff(x))?`<button class="btn primary" data-qr-staff="${esc(x.email)}">QR</button>`:""}${canMngStaff(x)?`<button class="btn" data-staff-edit="${esc(x.email)}">수정</button><button class="btn danger" data-staff-del="${esc(x.email)}">삭제</button>`:""}</div>`;
+  return `<details class="fold" data-fold="staff"${S.fold.staff?" open":""}><summary><h2 class="sec">선생님 로그인 관리 · 임원 등록</h2><span class="fold-sum">QR · 기기</span></summary>${qrTeams().length?`<h3 style="margin:4px 0 8px;font-size:15px">선생님 로그인 관리${qrCntTag("d")}</h3>${qrBody(qrTeams())}`:""}<h3 style="margin:14px 0 8px;font-size:15px">${full?"임원·공동관리자 등록":"임원 등록"}${qrCntTag("s")}</h3><div class="card">
     ${full?"":`<p class="muted" style="font-size:13px;margin:0 0 10px">${S.staffMgr==="all"?"모든 부서":esc(teams.map(t=>TEAMS[t].label).join("·"))}의 임원을 등록하고 QR을 만들어요.</p>`}
     ${L.length?`<div style="display:flex;justify-content:flex-end;margin:0 0 6px"><button type="button" class="btn" data-staffall="${gOpen?"close":"open"}">${gOpen?"모두 접기":"모두 펼치기"}</button></div>`+G.map(([k,lab,g])=>`<details class="fold staff-grp" data-fold="staff-${k}"${S.fold["staff-"+k]?" open":""}><summary><b>${lab}</b><span class="fold-sum">${g.length}명</span></summary><div class="admin-list">${g.map(row).join("")}</div></details>`).join(""):`<p class="muted" style="margin:0 0 10px">등록된 사람이 없어요.</p>`}
     <form id="staffForm" class="form" style="grid-template-columns:1fr"><label>이름<input id="f-sname" maxlength="20" required autocomplete="off"></label><label>이메일<input id="f-semail" type="email" inputmode="email" autocomplete="off" required></label>
     <label>구분<select id="f-srole">${teamOpts("")}${full?`<option value="co">공동관리자1</option><option value="co2">공동관리자2</option><option value="admin" ${S.isCo?"disabled":""}>총관리자</option>`:""}</select></label>
     ${posSelect("f-spos","")}
     <label id="f-steaml">담당 부서 (이 부서로만 로그인할 수 있어요)<select id="f-steam">${teams.length>1?`<option value="">부서 선택</option>`:""}${teams.map(t=>`<option value="${t}">${TEAMS[t].label}</option>`).join("")}</select></label>
-    <label id="f-spwl" hidden>공동관리자 비밀번호 (선택 · 비워 두면 본인이 QR로 들어와 만들어요)<input id="f-spw" type="password" maxlength="30" autocomplete="off"></label>
     <div class="actions" style="margin-top:0"><div class="spacer"></div><button class="btn primary" type="submit">등록</button></div></form></div></details>`;
 }
 document.addEventListener("change",e=>{if(e.target.id==="f-srole"){const l=document.querySelector("#f-spwl");if(l)l.hidden=e.target.value!=="co"&&e.target.value!=="co2";const tl=document.querySelector("#f-steaml");if(tl)tl.hidden=roleOf(e.target.value).role!=="team"}});
 document.addEventListener("submit",async e=>{
   if(e.target.id!=="staffForm")return;e.preventDefault();
-  const f={name:$("#f-sname").value.trim(),email:$("#f-semail").value.trim(),...roleOf($("#f-srole").value),pw:($("#f-spw").value||"").trim(),team:($("#f-steam")||{}).value||"",pos:($("#f-spos")||{}).value||""};
-  try{const list=await tracked(call("staffAdd",posFix(f)));S.staff=list;if(!AUTH().email)storeEmail(f.email);render();toast(f.role==="co"||f.role==="co2"?`${f.role==="co2"?"공동관리자2를":"공동관리자1을"} 등록했어요. 비밀번호를 본인에게 알려 주세요`:f.role==="admin"?"총관리자 계정을 등록했어요. 관리자 비밀번호로 로그인합니다.":"임원 이메일을 등록했어요")}
+  const f={name:$("#f-sname").value.trim(),email:$("#f-semail").value.trim(),...roleOf($("#f-srole").value),pw:"",team:($("#f-steam")||{}).value||"",pos:($("#f-spos")||{}).value||""};
+  try{const list=await tracked(call("staffAdd",posFix(f)));S.staff=list;if(!AUTH().email)storeEmail(f.email);render();toast(f.role==="co"||f.role==="co2"?`${f.role==="co2"?"공동관리자2를":"공동관리자1을"} 등록했어요. [QR]로 본인 전용 로그인 링크를 만들어 보내 주세요`:f.role==="admin"?"총관리자 계정을 등록했어요. 관리자 비밀번호로 로그인합니다.":"임원 이메일을 등록했어요")}
   catch(err){alertBox("등록하지 못했어요",err.message)}
 });
 function openStaffEdit(email){
@@ -3684,15 +3594,14 @@ function openStaffEdit(email){
     <div class="form" style="grid-template-columns:1fr"><label>이름<input id="f-esn" maxlength="20" value="${esc(x.name)}" required autocomplete="off"></label><label>이메일<input id="f-ese" type="email" inputmode="email" value="${esc(x.email)}" required autocomplete="off"></label>
     <label>구분<select id="f-esr">${teamOpts(x.role==="team"?x.duty||"-":"")}${full?`<option value="co" ${x.role==="co"?"selected":""}>공동관리자1</option><option value="co2" ${x.role==="co2"?"selected":""}>공동관리자2</option><option value="admin" ${x.role==="admin"?"selected":""} ${S.isCo?"disabled":""}>총관리자</option>`:""}</select></label>
     ${posSelect("f-espos",x.pos||(POS_EXTRA.includes(x.duty)?x.duty:""))}
-    <label id="f-esteaml" ${x.role==="team"?"":"hidden"}>담당 부서 (이 부서로만 로그인할 수 있어요)<select id="f-este">${teams.length>1?`<option value="">부서 선택</option>`:""}${teams.map(t=>`<option value="${t}" ${x.team===t?"selected":""}>${TEAMS[t].label}</option>`).join("")}</select></label>
-    <label id="f-espwl" ${x.role==="co"||x.role==="co2"?"":"hidden"}>공동관리자 비밀번호 (영문+숫자 6자 이상, 비워 두면 그대로)<input id="f-espw" type="password" maxlength="30" autocomplete="off"></label></div>
+    <label id="f-esteaml" ${x.role==="team"?"":"hidden"}>담당 부서 (이 부서로만 로그인할 수 있어요)<select id="f-este">${teams.length>1?`<option value="">부서 선택</option>`:""}${teams.map(t=>`<option value="${t}" ${x.team===t?"selected":""}>${TEAMS[t].label}</option>`).join("")}</select></label></div>
     <p class="err" id="esErr" hidden></p>
     <div class="actions"><div class="spacer"></div><button type="button" class="btn" data-close>취소</button><button class="btn primary" type="submit">저장</button></div></form>`;
   document.body.appendChild(ov);
   ov.addEventListener("click",e=>{if(e.target===ov||e.target.closest("[data-close]"))ov.remove()});
-  ov.addEventListener("change",e=>{if(e.target.id==="f-esr"){ov.querySelector("#f-espwl").hidden=e.target.value!=="co"&&e.target.value!=="co2";ov.querySelector("#f-esteaml").hidden=roleOf(e.target.value).role!=="team"}});
+  ov.addEventListener("change",e=>{if(e.target.id==="f-esr"){ov.querySelector("#f-esteaml").hidden=roleOf(e.target.value).role!=="team"}});
   ov.querySelector("form").addEventListener("submit",async e=>{
-    e.preventDefault();const f={name:ov.querySelector("#f-esn").value.trim(),email:ov.querySelector("#f-ese").value.trim(),...roleOf(ov.querySelector("#f-esr").value),pw:(ov.querySelector("#f-espw").value||"").trim(),team:ov.querySelector("#f-este").value||"",pos:ov.querySelector("#f-espos")?ov.querySelector("#f-espos").value:(x.pos||"")};
+    e.preventDefault();const f={name:ov.querySelector("#f-esn").value.trim(),email:ov.querySelector("#f-ese").value.trim(),...roleOf(ov.querySelector("#f-esr").value),pw:"",team:ov.querySelector("#f-este").value||"",pos:ov.querySelector("#f-espos")?ov.querySelector("#f-espos").value:(x.pos||"")};
     try{const list=await tracked(call("staffEdit",email,posFix(f)));if(String(AUTH().email||"").toLowerCase()===email.toLowerCase())storeEmail(f.email);S.staff=list;ov.remove();render();toast("수정했어요")}
     catch(err){const el=ov.querySelector("#esErr");el.textContent=err.message;el.hidden=false}
   });
@@ -4127,5 +4036,39 @@ setInterval(()=>{
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&!pending)checkUpdate()});
 </script>
 
+<script>
+(function () {
+  var BUILD = '20261220124045';
+  // 1) 서비스워커: 항상 최신 sw.js 를 확인하고, 새 버전이 잡히면 자동으로 새로고침
+  if ('serviceWorker' in navigator) {
+    var had = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(function (reg) {
+      reg.update();
+      document.addEventListener('visibilitychange', function () { if (!document.hidden) reg.update(); });
+    }).catch(function () {});
+    navigator.serviceWorker.addEventListener('controllerchange', function () { if (had) refresh(); });
+  }
+  // 2) 버전 확인: version.json 은 캐시를 거치지 않고 읽어서, 내 화면과 다르면 새로 불러옴
+  function busy() { return !!document.querySelector('.overlay') || (typeof pending !== 'undefined' && pending > 0); }
+  function clearAll() {
+    return (window.caches ? caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }) : Promise.resolve()).catch(function () {});
+  }
+  function refresh(build) {
+    if (busy()) { setTimeout(function () { refresh(build); }, 3000); return; }
+    var n = Number(sessionStorage.getItem('ya-reload') || 0);
+    if (n >= 3) return;                       // 무한 새로고침 방지
+    sessionStorage.setItem('ya-reload', String(n + 1));
+    clearAll().then(function () { location.replace(location.pathname + '?v=' + (build || Date.now())); });
+  }
+  function check() {
+    fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+      if (j && j.build && j.build !== BUILD) refresh(j.build); else sessionStorage.removeItem('ya-reload');
+    }).catch(function () {});
+  }
+  check();
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) check(); });
+  setInterval(function () { if (!document.hidden) check(); }, 60000);
+})();
+</script>
 </body>
 </html>
