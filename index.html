@@ -3245,14 +3245,14 @@ function promoStatus(t){
   return r&&runsOfRec(r).length?`${y}년 연말 등반 ${live.length?"완료":"되돌림"} · ${new Date(r.at).toLocaleDateString("ko-KR")}${live.length?` · ${n}명`:""}`:`${y}년 연말 등반 전 · 대상 ${planPromotion(t).length}명${promoSkipped(t).length?` · 뺌 ${promoSkipped(t).length}명`:""}`;
 }
 /* 새해 반편성·교사 명단 반영 미리보기·결과 (명단은 서버에만 있어요) */
-const PLAN_LAB=[["check","확인 필요"],["left","제적 처리할 학생"],["tLeft","제적 처리할 교사"],["added","새로 등록할 학생"],["moved","등반한 반과 다른 반으로 옮길 학생"],["tAdded","새로 등록할 교사"],["tMoved","옮길 교사"],["sAdded","새로 등록할 임원 (반영 뒤 QR을 보내 주세요)"],["sChanged","직분이 바뀔 임원"],["sExtra","명단에 없는 임원 (그대로 둬요)"]];
+const PLAN_LAB=[["check","확인 필요"],["left","제적 처리할 학생"],["tLeft","제적 처리할 교사"],["sLeft","해제할 임원 (임원 QR 로그인이 막혀요)"],["added","새로 등록할 학생"],["moved","등반한 반과 다른 반으로 옮길 학생"],["tAdded","새로 등록할 교사"],["tMoved","옮길 교사"],["sAdded","새로 등록할 임원 (반영 뒤 QR을 보내 주세요)"],["sChanged","직분이 바뀔 임원"]];
 async function openPlanView(){
   const ov=document.createElement("div");ov.className="overlay";ov.innerHTML='<div class="sheet" role="dialog" aria-label="새해 명단 반영"><p class="muted">불러오는 중…</p></div>';document.body.appendChild(ov);
   ov.addEventListener("click",e=>{if(e.target===ov||e.target.closest("[data-close]"))ov.remove()});
   const foot='<div class="actions"><div class="spacer"></div><button type="button" class="btn" data-close>닫기</button></div>',box=ov.firstElementChild;
   try{const d=await call("planView"),R=d.rep||{};
     box.innerHTML=`<h3>${d.year}년 명단 반영 ${d.done?"결과":"미리보기"}</h3><p class="muted" style="margin:0 0 10px;font-size:14px">${d.done?"첨부한 반편성·교사 명단을 반영했어요.":`아직 바뀐 것은 없어요. ${esc(d.day)} 낮 ${d.hour}시 자동 등반이 끝나면 아래처럼 바뀌어요. 제적된 사람은 나중에 명단에서 출석으로 되돌릴 수 있어요.`}</p>`+
-      PLAN_LAB.filter(([k])=>(R[k]||[]).length).map(([k,l])=>`<details class="fold" ${k==="check"||k==="left"||k==="tLeft"?"open":""}><summary><b>${d.done?l.replace("할 ","한 ").replace("바뀔","바뀐").replace("옮길","옮긴"):l}</b><span class="fold-sum">${R[k].length}</span></summary><div style="font-size:14px;line-height:1.7">${R[k].map(esc).join("<br>")}</div></details>`).join("")+foot;
+      PLAN_LAB.filter(([k])=>(R[k]||[]).length).map(([k,l])=>`<details class="fold" ${k==="check"||k==="left"||k==="tLeft"||k==="sLeft"?"open":""}><summary><b>${d.done?l.replace(/할 /,"한 ").replace("바뀔","바뀐").replace("옮길","옮긴"):l}</b><span class="fold-sum">${R[k].length}</span></summary><div style="font-size:14px;line-height:1.7">${R[k].map(esc).join("<br>")}</div></details>`).join("")+foot;
   }catch(err){box.innerHTML='<h3>불러오지 못했어요</h3><p class="err">'+esc(err.message)+"</p>"+foot}
 }
 document.addEventListener("click",e=>{if(e.target.closest("#planView"))openPlanView()});
@@ -4099,7 +4099,7 @@ document.addEventListener("visibilitychange",()=>{if(!document.hidden&&!pending)
 
 <script>
 (function () {
-  var BUILD = '20261222172037';
+  var BUILD = '20261222172252';
   // 1) 서비스워커: 항상 최신 sw.js 를 확인하고, 새 버전이 잡히면 자동으로 새로고침
   if ('serviceWorker' in navigator) {
     var had = !!navigator.serviceWorker.controller;
