@@ -1505,7 +1505,7 @@ const banOf=p=>{const l=classLabel(p);return ageLabel(p)&&l&&!/반$/.test(l)?l+"
 const ageClassLabel=p=>[ageLabel(p),banOf(p)].filter(Boolean).join(" · ");
 const homeroomOf=(g,sec)=>{const c=classOf(g);return (sec?(c.teachers||{})[sec]:c.teacher)||""};
 /* 담임은 여러 명일 수 있어요. 저장은 "김은혜, 박요한"처럼 쉼표로 이어서 한 칸에 */
-/* 같은 사람 이름인지 (띄어쓰기 무시). '정나리(정미유)'는 '정나리'·'정미유'와도 같아요 */
+/* 같은 사람 이름인지 (띄어쓰기 무시). '김가나(김다라)'는 '김가나'·'김다라'와도 같아요 */
 const nameMatch=(a,b)=>{const s=String(a||"").replace(/\s+/g,""),t=String(b||"").replace(/\s+/g,"");if(!t)return false;if(s===t)return true;const m=s.match(/^(.+?)[(（](.+?)[)）]$/);return !!m&&(m[1]===t||m[2]===t)};
 const sameName=(a,b)=>nameMatch(a,b)||nameMatch(b,a);
 const hrNames=v=>[...new Set(String(v||"").split(/\s*[,，]\s*/).map(x=>x.trim()).filter(Boolean))];
@@ -3244,6 +3244,18 @@ function promoStatus(t){
   const live=liveRuns(r);const n=live.reduce((a,x)=>a+(x.count||0),0);
   return r&&runsOfRec(r).length?`${y}년 연말 등반 ${live.length?"완료":"되돌림"} · ${new Date(r.at).toLocaleDateString("ko-KR")}${live.length?` · ${n}명`:""}`:`${y}년 연말 등반 전 · 대상 ${planPromotion(t).length}명${promoSkipped(t).length?` · 뺌 ${promoSkipped(t).length}명`:""}`;
 }
+/* 새해 반편성·교사 명단 반영 미리보기·결과 (명단은 서버에만 있어요) */
+const PLAN_LAB=[["check","확인 필요"],["left","제적 처리할 학생"],["added","새로 등록할 학생"],["moved","등반한 반과 다른 반으로 옮길 학생"],["tAdded","새로 등록할 교사"],["tMoved","옮길 교사"],["sAdded","새로 등록할 임원 (반영 뒤 QR을 보내 주세요)"],["sChanged","직분이 바뀔 임원"],["tExtra","명단에 없는 교사 (그대로 둬요)"],["sExtra","명단에 없는 임원 (그대로 둬요)"]];
+async function openPlanView(){
+  const ov=document.createElement("div");ov.className="overlay";ov.innerHTML='<div class="sheet" role="dialog" aria-label="새해 명단 반영"><p class="muted">불러오는 중…</p></div>';document.body.appendChild(ov);
+  ov.addEventListener("click",e=>{if(e.target===ov||e.target.closest("[data-close]"))ov.remove()});
+  const foot='<div class="actions"><div class="spacer"></div><button type="button" class="btn" data-close>닫기</button></div>',box=ov.firstElementChild;
+  try{const d=await call("planView"),R=d.rep||{};
+    box.innerHTML=`<h3>${d.year}년 명단 반영 ${d.done?"결과":"미리보기"}</h3><p class="muted" style="margin:0 0 10px;font-size:14px">${d.done?"첨부한 반편성·교사 명단을 반영했어요.":`아직 바뀐 것은 없어요. ${esc(d.day)} 낮 ${d.hour}시 자동 등반이 끝나면 아래처럼 바뀌어요. 제적된 학생은 나중에 명단에서 출석으로 되돌릴 수 있어요.`}</p>`+
+      PLAN_LAB.filter(([k])=>(R[k]||[]).length).map(([k,l])=>`<details class="fold" ${k==="check"||k==="left"?"open":""}><summary><b>${d.done?l.replace("할 ","한 ").replace("바뀔","바뀐").replace("옮길","옮긴"):l}</b><span class="fold-sum">${R[k].length}</span></summary><div style="font-size:14px;line-height:1.7">${R[k].map(esc).join("<br>")}</div></details>`).join("")+foot;
+  }catch(err){box.innerHTML='<h3>불러오지 못했어요</h3><p class="err">'+esc(err.message)+"</p>"+foot}
+}
+document.addEventListener("click",e=>{if(e.target.closest("#planView"))openPlanView()});
 /* 12월 마지막 주일 다음 날 낮 12시 자동 등반 안내 (날짜와 예약 여부는 서버가 알려 준다) */
 function autoPromoText(){
   const a=S.autoPromo;if(!a||!a.day)return "";const [y,m,d]=a.day.split("-").map(Number);
@@ -3351,7 +3363,7 @@ function openClassAssign(t){
 const PROMO_TEAMS=["infant","toddler","youth","teen"];
 function renderPromoAdmin(){
   return `<details class="fold" data-fold="promo"${S.fold.promo?" open":""}><summary><h2 class="sec">연말 학년 등반</h2><span class="fold-sum">완료 ${PROMO_TEAMS.filter(promoDone).length}곳 / 대상 ${PROMO_TEAMS.length}곳</span></summary><p class="muted" style="font-size:13px;margin:0 0 10px"><b>${esc(autoPromoText())}</b> 그 전에 손으로 먼저 등반한 부서는 자동 등반에서 건너뛰어요. 유급·보류 학생은 미리 이름을 눌러 빼 주세요. 이 메뉴는 총관리자·공동관리자에게만 보여요. 맨 위 학년은 다음 부서로 올라가고(영아 4세→유아 5세, 유아 7세→유소년, 6학년→중고등 중1), 고3은 졸업해요.</p>
-    <div style="display:flex;justify-content:flex-end;margin:0 0 8px"><button class="btn" id="gradXlsx">올해 졸업 예정자 명단 엑셀로 받기</button></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin:0 0 8px">${S.autoPromo&&S.autoPromo.plan?`<button class="btn primary" id="planView">${S.autoPromo.year+1}년 명단 반영 ${S.autoPromo.planDone?"결과":"미리보기"}</button>`:""}<button class="btn" id="gradXlsx">올해 졸업 예정자 명단 엑셀로 받기</button></div>
     <div class="card admin-list">${PROMO_TEAMS.map(t=>{const todo=promoGroups(t),done=promoDone(t)?promoDoneGroups(t):[];
       return `<details class="fold promo-team" data-fold="promo-${t}"${S.fold["promo-"+t]?" open":""}><summary><b>${TEAMS[t].label}</b><span class="code none">${esc(promoStatus(t))}</span><button class="btn" data-promo="${t}">등반</button><button class="btn danger" data-promo-undo="${t}">되돌리기</button></summary>
         ${todo.length?`<p class="muted" style="font-size:12px;margin:8px 0 0">등반 대상 ${todo.reduce((a,m)=>a+m.n,0)}명 · 이름을 누르면 등반에서 빼요 (유급·보류 등)</p><div class="move-list">${todo.map(m=>promoMoveRow(m,t)).join("")}</div>`:`<p class="muted" style="font-size:13px;margin:8px 0 0">남은 등반 대상이 없어요.</p>`}
@@ -4087,7 +4099,7 @@ document.addEventListener("visibilitychange",()=>{if(!document.hidden&&!pending)
 
 <script>
 (function () {
-  var BUILD = '20261222162847';
+  var BUILD = '20261222164425';
   // 1) 서비스워커: 항상 최신 sw.js 를 확인하고, 새 버전이 잡히면 자동으로 새로고침
   if ('serviceWorker' in navigator) {
     var had = !!navigator.serviceWorker.controller;
