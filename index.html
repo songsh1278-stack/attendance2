@@ -3255,7 +3255,29 @@ async function openPlanView(){
       PLAN_LAB.filter(([k])=>(R[k]||[]).length).map(([k,l])=>`<details class="fold" ${k==="check"||k==="left"||k==="tLeft"||k==="sLeft"?"open":""}><summary><b>${d.done?l.replace(/할 /,"한 ").replace("바뀔","바뀐").replace("옮길","옮긴"):l}</b><span class="fold-sum">${R[k].length}</span></summary><div style="font-size:14px;line-height:1.7">${R[k].map(esc).join("<br>")}</div></details>`).join("")+foot;
   }catch(err){box.innerHTML='<h3>불러오지 못했어요</h3><p class="err">'+esc(err.message)+"</p>"+foot}
 }
-document.addEventListener("click",e=>{if(e.target.closest("#planView"))openPlanView()});
+document.addEventListener("click",e=>{if(e.target.closest("#planView"))openPlanView();else if(e.target.closest("#fixView"))openFixView()});
+/* 추가 명단(중고등 반편성) 비교·반영. 미리보기에서 [반영하기]를 눌러야만 저장돼요 */
+async function openFixView(){
+  const ov=document.createElement("div");ov.className="overlay";ov.innerHTML='<div class="sheet" role="dialog" aria-label="추가 명단 반영"><p class="muted">불러오는 중…</p></div>';document.body.appendChild(ov);
+  let busy=false;ov.addEventListener("click",e=>{if(!busy&&(e.target===ov||e.target.closest("[data-close]")))ov.remove()});
+  const box=ov.firstElementChild,foot=b=>'<p class="err" id="fixErr" role="alert"></p><div class="actions"><div class="spacer"></div><button type="button" class="btn" data-close>닫기</button>'+(b?'<button type="button" class="btn primary" id="fixGo">반영하기</button>':"")+"</div>";
+  let d;try{d=await call("fixView")}catch(err){box.innerHTML='<h3>불러오지 못했어요</h3><p class="err">'+esc(err.message)+"</p>"+foot(false);return}
+  const R=d.rep,sec=(l,n,b)=>n?`<details class="fold" open><summary><b>${l}</b><span class="fold-sum">${n}</span></summary><div style="font-size:14px;line-height:1.7">${b}</div></details>`:"",lines=a=>a.map(esc).join("<br>");
+  const boxes=a=>'<p class="muted" style="margin:0 0 6px;font-size:13px">제적할 사람만 체크하세요. 체크하지 않으면 그대로 있어요. 제적해도 출석 기록은 남아요.</p>'+a.map(([id,l])=>`<label style="display:flex;gap:8px;align-items:center;min-height:36px"><input type="checkbox" data-drop="${esc(id)}">${esc(l)}</label>`).join("");
+  const body=sec("확인 필요 (직접 고쳐 주세요)",R.check.length,lines(R.check))+
+    sec("학년을 골라 주세요",R.ask.length,R.ask.map(a=>`<label style="display:flex;gap:8px;align-items:center;min-height:40px"><span style="flex:1">${esc(a.n)} <span class="muted">(지금: ${esc(a.now)})</span></span><select data-pick="${esc(a.n)}"><option value="">그대로 두기</option>${a.opts.map(([k,l])=>`<option value="${esc(k)}">${esc(l)}</option>`).join("")}</select></label>`).join(""))+
+    sec("파일에 없는 학생",R.gone.length,boxes(R.gone))+sec("파일에 없는 교사",R.tGone.length,boxes(R.tGone))+
+    sec("새로 등록할 학생",R.added.length,lines(R.added))+sec("반을 옮길 학생",R.moved.length,lines(R.moved))+
+    sec("새로 등록할 교사",R.tAdded.length,lines(R.tAdded))+sec("바뀔 교사 정보",R.tChanged.length,lines(R.tChanged))+sec("바뀔 담임",R.hr.length,lines(R.hr));
+  const can=["ask","gone","tGone","added","moved","tAdded","tChanged","hr"].some(k=>R[k].length);
+  box.innerHTML=`<h3>${esc(d.title)} 비교</h3><p class="muted" style="margin:0 0 10px;font-size:14px">파일의 학생 ${d.total}명 가운데 ${R.same}명은 이미 맞는 반에 있어요. ${body?"아직 바뀐 것은 없어요. [반영하기]를 누르면 시트를 백업한 뒤 아래처럼 바꿔요.":"교사와 담임까지 모두 파일과 같아요."}</p>`+body+foot(can);
+  const go=box.querySelector("#fixGo");if(go)go.onclick=async()=>{
+    if(busy)return;const pick={},drop=[...box.querySelectorAll("[data-drop]:checked")].map(x=>x.dataset.drop);box.querySelectorAll("[data-pick]").forEach(x=>{if(x.value)pick[x.dataset.pick]=x.value});
+    busy=true;const ctl=[...box.querySelectorAll("button,input,select")];ctl.forEach(x=>x.disabled=true);go.textContent="반영 중…";box.querySelector("#fixErr").textContent="";
+    try{const r=await tracked(call("fixApply",{sig:d.sig,pick,drop}));ov.remove();await load();toast(r.n?"명단을 반영했어요":"바꿀 것이 없어요")}
+    catch(err){busy=false;ctl.forEach(x=>x.disabled=false);go.textContent="반영하기";box.querySelector("#fixErr").textContent=err.message}
+  };
+}
 /* 12월 마지막 주일 다음 날 낮 12시 자동 등반 안내 (날짜와 예약 여부는 서버가 알려 준다) */
 function autoPromoText(){
   const a=S.autoPromo;if(!a||!a.day)return "";const [y,m,d]=a.day.split("-").map(Number);
@@ -3363,7 +3385,7 @@ function openClassAssign(t){
 const PROMO_TEAMS=["infant","toddler","youth","teen"];
 function renderPromoAdmin(){
   return `<details class="fold" data-fold="promo"${S.fold.promo?" open":""}><summary><h2 class="sec">연말 학년 등반</h2><span class="fold-sum">완료 ${PROMO_TEAMS.filter(promoDone).length}곳 / 대상 ${PROMO_TEAMS.length}곳</span></summary><p class="muted" style="font-size:13px;margin:0 0 10px"><b>${esc(autoPromoText())}</b> 그 전에 손으로 먼저 등반한 부서는 자동 등반에서 건너뛰어요. 유급·보류 학생은 미리 이름을 눌러 빼 주세요. 이 메뉴는 총관리자·공동관리자에게만 보여요. 맨 위 학년은 다음 부서로 올라가고(영아 4세→유아 5세, 유아 7세→유소년, 6학년→중고등 중1), 고3은 졸업해요.</p>
-    <div style="display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin:0 0 8px">${S.autoPromo&&S.autoPromo.plan?`<button class="btn primary" id="planView">${S.autoPromo.year+1}년 명단 반영 ${S.autoPromo.planDone?"결과":"미리보기"}</button>`:""}<button class="btn" id="gradXlsx">올해 졸업 예정자 명단 엑셀로 받기</button></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin:0 0 8px">${S.autoPromo&&S.autoPromo.plan?`<button class="btn primary" id="planView">${S.autoPromo.year+1}년 명단 반영 ${S.autoPromo.planDone?"결과":"미리보기"}</button>`:""}${S.autoPromo&&S.autoPromo.fix?`<button class="btn primary" id="fixView">${esc(S.autoPromo.fix)} 비교·반영</button>`:""}<button class="btn" id="gradXlsx">올해 졸업 예정자 명단 엑셀로 받기</button></div>
     <div class="card admin-list">${PROMO_TEAMS.map(t=>{const todo=promoGroups(t),done=promoDone(t)?promoDoneGroups(t):[];
       return `<details class="fold promo-team" data-fold="promo-${t}"${S.fold["promo-"+t]?" open":""}><summary><b>${TEAMS[t].label}</b><span class="code none">${esc(promoStatus(t))}</span><button class="btn" data-promo="${t}">등반</button><button class="btn danger" data-promo-undo="${t}">되돌리기</button></summary>
         ${todo.length?`<p class="muted" style="font-size:12px;margin:8px 0 0">등반 대상 ${todo.reduce((a,m)=>a+m.n,0)}명 · 이름을 누르면 등반에서 빼요 (유급·보류 등)</p><div class="move-list">${todo.map(m=>promoMoveRow(m,t)).join("")}</div>`:`<p class="muted" style="font-size:13px;margin:8px 0 0">남은 등반 대상이 없어요.</p>`}
@@ -4099,7 +4121,7 @@ document.addEventListener("visibilitychange",()=>{if(!document.hidden&&!pending)
 
 <script>
 (function () {
-  var BUILD = '20261226131155';
+  var BUILD = '20261230150305';
   // 1) 서비스워커: 항상 최신 sw.js 를 확인하고, 새 버전이 잡히면 자동으로 새로고침
   if ('serviceWorker' in navigator) {
     var had = !!navigator.serviceWorker.controller;
